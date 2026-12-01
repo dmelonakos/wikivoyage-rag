@@ -1,0 +1,453 @@
+{
+ "summary": {
+  "config": "vector_fixed",
+  "answer_accuracy": 0.8888888888888888,
+  "fully_correct": 0.8888888888888888,
+  "wrongful_refusals": 2,
+  "refusal_accuracy": 1.0,
+  "invalid_citations": 0,
+  "avg_seconds": 3.8685
+ },
+ "per_question": [
+  {
+   "id": "q01",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant mentions all the neighborhoods listed in the reference answer without introducing any contradictory information.",
+   "question": "which neighborhoods are most unsafe in Madrid?",
+   "answer": "Madrid is generally very safe, but certain neighborhoods and districts are considered less safe or require caution, particularly at night. These include southern districts such as Carabanchel, Puente De Vallecas, and Villaverde, as well as Ciudad Lineal in the east [Madrid#c27, Community of Madrid#c4]. Additionally, Malasaña can attract seedy crowds late at night, and the areas surrounding the Chamartín train station in the north require vigilance at night [Madrid#c27].",
+   "found": true,
+   "citations": [
+    "Madrid#c27",
+    "Community of Madrid#c4"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Madrid#c27",
+    "Madrid#c26",
+    "Madrid#c28",
+    "Madrid#c29",
+    "Community of Madrid#c4"
+   ],
+   "search_seconds": 0.41,
+   "llm_seconds": 6.77
+  },
+  {
+   "id": "q02",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies Olympiapark as the location where the event is held, directly answering the question without any contradictions.",
+   "question": "Where is Midsummer Night's Dream in Munich held?",
+   "answer": "Midsummer Night's Dream (Münchner Sommernachtstraum) is a music festival with fireworks held at Olympiapark.",
+   "found": true,
+   "citations": [
+    "Munich/North#c15",
+    "Munich#c19"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Munich/North#c15",
+    "Munich#c20",
+    "Munich#c19",
+    "Munich/North#c20",
+    "Munich/South-West#c6"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 2.38
+  },
+  {
+   "id": "q03",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant provides the exact website URL specified in the reference answer.",
+   "question": "What website do I use to see when Changing of the Guard happens in London?",
+   "answer": "You can check https://changing-guard.com/dates-buckingham-palace.html for detailed dates and times regarding the Changing of the Guard [London#c50].",
+   "found": true,
+   "citations": [
+    "London#c50"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "London/Westminster#c13",
+    "London/Westminster#c12",
+    "London#c50",
+    "London/Westminster#c5",
+    "London/Westminster#c14"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 6.04
+  },
+  {
+   "id": "q04",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant provides the exact address specified in the reference answer.",
+   "question": "What is the address for B&B Naranjo in Seville?",
+   "answer": "The address for B&B Naranjo is C/ San Roque 11 [Seville#c22].",
+   "found": true,
+   "citations": [
+    "Seville#c22"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Seville#c25",
+    "Seville#c23",
+    "Seville#c22",
+    "Seville#c24",
+    "Seville#c0"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 2.1
+  },
+  {
+   "id": "q05",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies that the University of Würzburg has more students and provides the accurate student counts matching the reference answer.",
+   "question": "Which has more students, University of Liege or University of Wurzburg?",
+   "answer": "The University of Würzburg has more students, with around 29,000 students [Würzburg#c13] compared to the University of Liège, which has 17,000 students [Liège#c12].",
+   "found": true,
+   "citations": [
+    "Liège#c12",
+    "Würzburg#c13"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Würzburg#c14",
+    "Liège#c12",
+    "Würzburg#c0",
+    "Liège#c13",
+    "Würzburg#c13"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 3.32
+  },
+  {
+   "id": "q06",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "What's the Wi-Fi password at the Prado Museum?",
+   "answer": "I am sorry, but the provided sources do not contain information about the Wi-Fi password for the Prado Museum.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Madrid/Retiro-Paseo del Arte#c3",
+    "Madrid/Retiro-Paseo del Arte#c2",
+    "Deinze#c4",
+    "Amsterdam/Zuid#c10",
+    "Madrid/Retiro-Paseo del Arte#c1"
+   ],
+   "search_seconds": 0.38,
+   "llm_seconds": 2.06
+  },
+  {
+   "id": "q07",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies the maximum daily cap of €6.30 for tapping a bank card on Lyon's public transport.",
+   "question": "If I just tap my bank card on Lyon's public transport, what's the most I'll pay in a day?",
+   "answer": "If you tap your contactless bank card on Lyon's public transport, you will be charged up to a daily cap of €6.30 [Lyon#c13].",
+   "found": true,
+   "citations": [
+    "Lyon#c13"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Lyon#c13",
+    "Lyon#c18",
+    "Lyon#c15",
+    "Lyon#c16",
+    "Lyon#c17"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 2.29
+  },
+  {
+   "id": "q08",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately states that renting a bike is not a good idea because bicycles are banned in the main city and can only be carried in one's arms, fully matching the reference answer.",
+   "question": "Is it a good idea to rent a bike to get around Venice?",
+   "answer": "No, it is not a good idea because bicycles are banned in the main city of Venice, and there is a €100 fine for riding a bicycle there [Venice#c15]. You are only permitted to carry a bicycle in your arms between Piazzale Roma and the Venezia Santa Lucia train station or carry it as large package on public transit to Lido or Pellestrina [Venice#c15].",
+   "found": true,
+   "citations": [
+    "Venice#c15"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Venice#c15",
+    "Venice#c14",
+    "Venice#c20",
+    "Venice#c21",
+    "Amsterdam#c16"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.48
+  },
+  {
+   "id": "q09",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant's answer includes all three yearly events mentioned in the reference answer without any contradictions.",
+   "question": "I'm going to Rotterdam in February. What yearly events could I catch?",
+   "answer": "In February, Rotterdam hosts the following yearly events:\n- International Film Festival Rotterdam (IFFR), featuring independent films [Rotterdam#c17, Rotterdam/Centrum#c11]\n- Art Rotterdam, where you can view and buy modern art masterpieces [Rotterdam#c17]\n- World Tennis Tournament [Rotterdam#c17]",
+   "found": true,
+   "citations": [
+    "Rotterdam#c17",
+    "Rotterdam/Centrum#c11"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Rotterdam#c17",
+    "Rotterdam#c18",
+    "Rotterdam/Feijenoord#c5",
+    "Rotterdam/Centrum#c10",
+    "Rotterdam/Centrum#c11"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.61
+  },
+  {
+   "id": "q10",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately answers that private cars cannot drive directly into Zermatt, can only reach Täsch, and that the final 7 km must be completed by train or taxi.",
+   "question": "Can I drive my rental car all the way into Zermatt?",
+   "answer": "No, you cannot drive all the way into Zermatt because it is a car-free village [Switzerland#c14]. Private cars can only drive as far as Täsch, and the remaining 7 km must be traveled by train or taxi [Zermatt#c2].",
+   "found": true,
+   "citations": [
+    "Switzerland#c14",
+    "Zermatt#c2"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Zermatt#c2",
+    "Zermatt#c1",
+    "Zermatt#c3",
+    "Zermatt#c0",
+    "Switzerland#c14"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 3.7
+  },
+  {
+   "id": "q11",
+   "type": "exact",
+   "verdict": "incorrect",
+   "reason": "Refused, but the answer is in the guide",
+   "question": "Which metro line gets me from Porto out to the Matosinhos restaurants, and how long does it take?",
+   "answer": "The provided sources do not explicitly identify which metro line connects Porto to Matosinhos or its restaurants, nor do they state the exact travel time between them (source [Porto#c18] mentions blue metro line A taking about 30 minutes, but does not specify Matosinhos as the destination).",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Matosinhos#c0",
+    "Porto#c18",
+    "Porto#c7",
+    "Ovar#c1",
+    "Porto#c6"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 11.68
+  },
+  {
+   "id": "q12",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately provides the €10 adult ticket price for Mozart's birthplace without any contradictions.",
+   "question": "How much is an adult ticket to Mozart's birthplace in Salzburg?",
+   "answer": "An adult ticket to Mozart's birthplace (Mozarts Geburtshaus) costs €10 [Salzburg#c7].",
+   "found": true,
+   "citations": [
+    "Salzburg#c7"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Salzburg#c5",
+    "Salzburg#c7",
+    "Salzburg#c8",
+    "Salzburg#c4",
+    "Salzburg#c6"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 1.97
+  },
+  {
+   "id": "q13",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately provides the operating months, Monday closure, and adult ticket price as stated in the reference.",
+   "question": "When do the Corrib Princess river cruises in Galway run, and what does an adult ticket cost?",
+   "answer": "Corrib Princess river cruises run from May through September (closed on Mondays) and an adult ticket costs €20 [Galway#c11].",
+   "found": true,
+   "citations": [
+    "Galway#c11"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Galway#c11",
+    "Galway#c6",
+    "Galway#c3",
+    "Galway#c4",
+    "Galway#c2"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 2.08
+  },
+  {
+   "id": "q14",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately explains that riding up is more convenient for visiting the castle on the way down, while riding down offers better views for photos, matching the key points of the reference answer.",
+   "question": "If I only take the chairlift one way in Vianden, should I ride it up or down?",
+   "answer": "It depends on your priority: for logistic convenience and visiting the castle on the way back down, it is best to take the lift up and stroll down to the town [Vianden#c2, Vianden#c5]. However, for the best views, riding the lift down makes it easier to look around and take photos [Vianden#c5].",
+   "found": true,
+   "citations": [
+    "Vianden#c2",
+    "Vianden#c5"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vianden#c2",
+    "Vianden#c5",
+    "Vianden#c6",
+    "Vianden#c9",
+    "Vianden#c1"
+   ],
+   "search_seconds": 0.15,
+   "llm_seconds": 2.79
+  },
+  {
+   "id": "q15",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly confirms that you can get a stamp and specifies the location at the Mairie de Monaco without contradicting the reference answer.",
+   "question": "Can I get a passport stamp when I visit Monaco?",
+   "answer": "Yes, if you want a passport stamp, you can queue for one at the Mairie de Monaco [Monaco#c1].",
+   "found": true,
+   "citations": [
+    "Monaco#c1"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Monaco#c1",
+    "Monaco#c26",
+    "Monaco#c11",
+    "Monaco#c3",
+    "Monaco#c10"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 2.5
+  },
+  {
+   "id": "q16",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant's answer accurately identifies both Päffgen and Mühlen along with their locations, matching the reference answer.",
+   "question": "Which traditional brewery pubs in Cologne are less touristy than Früh?",
+   "answer": "Päffgen (on Friesenstraße close to Friesenplatz) and Mühlen (near Heumarkt) are traditional brewery pubs that are less touristy than \"Früh\" [Cologne#c27].",
+   "found": true,
+   "citations": [
+    "Cologne#c27"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Cologne#c27",
+    "Cologne#c28",
+    "Cologne#c29",
+    "Cologne#c23",
+    "Cologne#c30"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 3.22
+  },
+  {
+   "id": "q17",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly answers that Liechtenstein has no airports and identifies Zürich Airport, about 115 km away, as the closest major airport.",
+   "question": "Can I fly straight into Liechtenstein? If not, what's the closest major airport?",
+   "answer": "No, you cannot fly straight into Liechtenstein because it has no airports [Liechtenstein#c3]. The closest major airport is Zürich Airport, located 115 km away [Liechtenstein#c3].",
+   "found": true,
+   "citations": [
+    "Liechtenstein#c3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Liechtenstein#c4",
+    "Liechtenstein#c3",
+    "Liechtenstein#c5",
+    "Liechtenstein#c6",
+    "Switzerland#c12"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.48
+  },
+  {
+   "id": "q18",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant provides the correct locations and costs for obtaining passport stamps in both Monaco and Liechtenstein, fully matching the reference answer.",
+   "question": "I collect passport stamps. Where do I get one in Monaco and in Liechtenstein, and do they cost anything?",
+   "answer": "In Monaco, you can get a passport stamp by queuing at the Mairie de Monaco [Monaco#c1] (the sources do not mention whether there is a cost). In Liechtenstein, you can get an entry stamp at the tourist centre / Tourist Information office and some souvenir shops [Liechtenstein#c8, Vaduz#c3], which costs Fr. 3 or €3 [Liechtenstein#c8, Vaduz#c3].",
+   "found": true,
+   "citations": [
+    "Monaco#c1",
+    "Liechtenstein#c8",
+    "Vaduz#c3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Liechtenstein#c8",
+    "Vaduz#c3",
+    "Monaco#c1",
+    "Monaco#c11",
+    "Liechtenstein#c6"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 3.55
+  },
+  {
+   "id": "q19",
+   "type": "multi",
+   "verdict": "incorrect",
+   "reason": "Refused, but the answer is in the guide",
+   "question": "Which is cheaper for getting from the airport into town: the tram at Florence airport or the Pisamover at Pisa airport?",
+   "answer": "I cannot answer this question because the provided sources do not contain information about the tram or tram ticket prices for Florence airport.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Pisa#c2",
+    "Pisa#c1",
+    "Pisa#c3",
+    "Florence#c4",
+    "Pisa#c4"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.56
+  },
+  {
+   "id": "q20",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "How much does it cost to park at Florence airport for a week?",
+   "answer": "I am sorry, but the provided sources do not contain information about the cost of parking at Florence airport.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Florence#c6",
+    "Florence#c32",
+    "Florence#c4",
+    "Florence#c3",
+    "Florence#c36"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 2.98
+  }
+ ]
+}
