@@ -1,0 +1,21 @@
+﻿id,type,question,answer,source_title,source_section
+q01,fact,which neighborhoods are most unsafe in Madrid?,"The Malasana area, Carabanchel, Puente De Vallecas, Villaverde, Ciudad Lineal",Madrid,Stay safe
+q02,fact,Where is Midsummer Night's Dream in Munich held?,"On Olympiapark in July in Munich, Germany",Munich,Do
+q03,exact,What website do I use to see when Changing of the Guard happens in London?,https://changing-guard.com/dates-buckingham-palace.html,London,See
+q04,exact,What is the address for B&B Naranjo in Seville?,C/ San Roque 11,Seville,Sleep
+q05,multi,"Which has more students, University of Liege or University of Wurzburg?","University of Wurzburg, which has about 29,000 students compared to 17,000 at the University of Liege.",Liège; Würzburg,Learn
+q06,none,What's the Wi-Fi password at the Prado Museum?,Not in the guide,Madrid,
+q07,fact,"If I just tap my bank card on Lyon's public transport, what's the most I'll pay in a day?","€6.30 per day (€2.10 per 1-hour journey, capped at €6.30/day; transfers included)",Lyon,Get around
+q08,fact,Is it a good idea to rent a bike to get around Venice?,"No. Bicycles are banned in the main city; you can only carry a bike in your arms, not ride or wheel it.",Venice,Get around
+q09,fact,I'm going to Rotterdam in February. What yearly events could I catch?,"International Film Festival Rotterdam (IFFR), Art Rotterdam, and the world tennis tournament",Rotterdam,Do
+q10,fact,Can I drive my rental car all the way into Zermatt?,"No. Private cars can only go as far as Täsch. The last 7 km is by shuttle train (every 20 minutes from the Matterhorn Terminal Täsch, which has parking) or by taxi.",Zermatt,Get in
+q11,exact,"Which metro line gets me from Porto out to the Matosinhos restaurants, and how long does it take?","The blue metro line A, about 30 minutes",Porto,Eat
+q12,exact,How much is an adult ticket to Mozart's birthplace in Salzburg?,"€10 (or €17 combined with Mozart's Residence, the Wohnhaus)",Salzburg,See
+q13,exact,"When do the Corrib Princess river cruises in Galway run, and what does an adult ticket cost?","May to September, closed Mondays. Adult €20. It sails from Woodhead Quay.",Galway,Do
+q14,fact,"If I only take the chairlift one way in Vianden, should I ride it up or down?","Up. It's more convenient to ride up, then walk down to the castle and back to the village (though riding down gives better views for photos). The ride takes 11 minutes.",Vianden,Do
+q15,fact,Can I get a passport stamp when I visit Monaco?,"Yes. There's no border control with France, but you can queue for a stamp at the Mairie de Monaco (town hall).",Monaco,Get in
+q16,fact,Which traditional brewery pubs in Cologne are less touristy than Früh?,"Päffgen (on Friesenstraße, near Friesenplatz) and Mühlen (near Heumarkt)",Cologne,Drink
+q17,fact,"Can I fly straight into Liechtenstein? If not, what's the closest major airport?","No, Liechtenstein has no airports. The nearest major airport is Zürich, about 115 km away. (St. Gallen-Altenrhein, 53 km, has limited flights from Vienna.)",Liechtenstein,Get in
+q18,multi,"I collect passport stamps. Where do I get one in Monaco and in Liechtenstein, and do they cost anything?","Monaco: queue for one at the Mairie de Monaco (the guide doesn't mention a fee). Liechtenstein: any Tourist Office, for CHF3 or €3.",Monaco; Liechtenstein,Get in
+q19,multi,Which is cheaper for getting from the airport into town: the tram at Florence airport or the Pisamover at Pisa airport?,Florence. The T2 tram costs €1.70 one-way (about 20 minutes end to end); the Pisamover costs €6.50 (about 5 minutes).,Florence; Pisa,Get in
+q20,none,How much does it cost to park at Florence airport for a week?,"Not in the guide (it only lists city parking lots and hotel parking, not airport parking)",Florence,
