@@ -1,6 +1,7 @@
 import glob
 import json
 import os
+import sys
 import time
 
 import numpy as np
@@ -8,10 +9,11 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import errors, types
 
-CHUNKS_PATH = "data/processed/chunks_fixed.jsonl"
-BATCH_DIR = "data/processed/embeddings_fixed_batches"
-OUT_VECTORS = "data/processed/embeddings_fixed.npy"
-OUT_IDS = "data/processed/embeddings_fixed_ids.json"
+CHUNK_SET = sys.argv[1] if len(sys.argv) > 1 else "fixed"
+CHUNKS_PATH = f"data/processed/chunks_{CHUNK_SET}.jsonl"
+BATCH_DIR = f"data/processed/embeddings_{CHUNK_SET}_batches"
+OUT_VECTORS = f"data/processed/embeddings_{CHUNK_SET}.npy"
+OUT_IDS = f"data/processed/embeddings_{CHUNK_SET}_ids.json"
 
 MODEL = "gemini-embedding-001"
 DIMS = 768

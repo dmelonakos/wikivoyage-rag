@@ -7,9 +7,10 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-CHUNKS_PATH = "data/processed/chunks_fixed.jsonl"
-VECTORS_PATH = "data/processed/embeddings_fixed.npy"
-IDS_PATH = "data/processed/embeddings_fixed_ids.json"
+CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
+CHUNKS_PATH = f"data/processed/chunks_{CHUNK_SET}.jsonl"
+VECTORS_PATH = f"data/processed/embeddings_{CHUNK_SET}.npy"
+IDS_PATH = f"data/processed/embeddings_{CHUNK_SET}_ids.json"
 
 MODEL = "gemini-embedding-001"
 DIMS = 768

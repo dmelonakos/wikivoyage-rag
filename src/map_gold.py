@@ -1,10 +1,12 @@
 import csv
 import json
+import os
 import re
 
 QUESTIONS_PATH = "evals/questions.csv"
-CHUNKS_PATH = "data/processed/chunks_fixed.jsonl"
-OUT_PATH = "evals/gold_fixed.json"
+CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
+CHUNKS_PATH = f"data/processed/chunks_{CHUNK_SET}.jsonl"
+OUT_PATH = f"evals/gold_{CHUNK_SET}.json"
 
 
 def norm(text):

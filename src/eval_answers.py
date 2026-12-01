@@ -9,8 +9,9 @@ from pydantic import BaseModel
 from generate import ask
 from search import client
 
-GOLD_PATH = "evals/gold_fixed.json"
-CONFIG_NAME = sys.argv[1] if len(sys.argv) > 1 else "vector_fixed"
+CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
+GOLD_PATH = f"evals/gold_{CHUNK_SET}.json"
+CONFIG_NAME = sys.argv[1] if len(sys.argv) > 1 else f"vector_{CHUNK_SET}"
 JUDGE_MODEL = "gemini-3.8-flash"
 
 JUDGE_PROMPT = """You are grading a travel assistant's answer against a reference answer.

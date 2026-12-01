@@ -5,8 +5,9 @@ from datetime import datetime
 
 from search import vector_search
 
-GOLD_PATH = "evals/gold_fixed.json"
-CONFIG_NAME = sys.argv[1] if len(sys.argv) > 1 else "vector_fixed"
+CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
+GOLD_PATH = f"evals/gold_{CHUNK_SET}.json"
+CONFIG_NAME = sys.argv[1] if len(sys.argv) > 1 else f"vector_{CHUNK_SET}"
 MAX_K = 20
 
 with open(GOLD_PATH, encoding="utf-8") as f:
