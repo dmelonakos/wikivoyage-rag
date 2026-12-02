@@ -1,0 +1,597 @@
+{
+ "summary": {
+  "config": "expanded",
+  "questions": 36,
+  "recall@1": 0.6388888888888888,
+  "recall@5": 0.9166666666666666,
+  "recall@10": 1.0,
+  "recall@20": 1.0,
+  "mrr": 0.8708333333333333
+ },
+ "per_question": [
+  {
+   "id": "q01",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Madrid#s35",
+    "Community of Madrid#s8",
+    "Madrid#s36",
+    "Madrid#s37",
+    "Spain#s62"
+   ]
+  },
+  {
+   "id": "q02",
+   "type": "fact",
+   "group_ranks": [
+    2
+   ],
+   "first_rank": 2,
+   "all_found_rank": 2,
+   "top5": [
+    "Munich/North#s21",
+    "Munich#s22",
+    "Munich#s23",
+    "Munich/North#s0",
+    "Munich/South-West#s17"
+   ]
+  },
+  {
+   "id": "q03",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "London#s56",
+    "London/Westminster#s15",
+    "London/Westminster#s16",
+    "London/Westminster#s13",
+    "London/Westminster#s7"
+   ]
+  },
+  {
+   "id": "q04",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Seville#s27",
+    "Seville#s29",
+    "Seville#s28",
+    "Seville#s32",
+    "Seville#s0"
+   ]
+  },
+  {
+   "id": "q05",
+   "type": "multi",
+   "group_ranks": [
+    2,
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 2,
+   "top5": [
+    "Würzburg#s18",
+    "Liège#s17",
+    "Würzburg#s1",
+    "Würzburg#s19",
+    "Liège#s1"
+   ]
+  },
+  {
+   "id": "q07",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Lyon#s18",
+    "Lyon#s20",
+    "Lyon#s21",
+    "Lyon#s19",
+    "Lyon#s13"
+   ]
+  },
+  {
+   "id": "q08",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Venice#s20",
+    "Venice/Santa Croce#s2",
+    "Venice/Burano#s2",
+    "Mestre#s4",
+    "Infernetto#s4"
+   ]
+  },
+  {
+   "id": "q09",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Rotterdam#s20",
+    "Rotterdam/Feijenoord#s9",
+    "Rotterdam/Centrum#s11",
+    "Schiedam#s13",
+    "Netherlands#s48"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Zermatt#s3",
+    "Zermatt#s4",
+    "Zermatt#s16",
+    "Zermatt#s17",
+    "Zermatt#s8"
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "exact",
+   "group_ranks": [
+    6
+   ],
+   "first_rank": 6,
+   "all_found_rank": 6,
+   "top5": [
+    "Matosinhos#s2",
+    "Douro Litoral#s4",
+    "Póvoa de Varzim#s2",
+    "Porto#s10",
+    "Matosinhos#s0"
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "exact",
+   "group_ranks": [
+    4
+   ],
+   "first_rank": 4,
+   "all_found_rank": 4,
+   "top5": [
+    "Salzburg#s10",
+    "Salzburg#s6",
+    "Salzburg#s7",
+    "Salzburg#s9",
+    "Salzburg#s8"
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Galway#s13",
+    "Galway#s14",
+    "County Galway#s5",
+    "Galway#s4",
+    "Galway#s0"
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Vianden#s8",
+    "Vianden#s4",
+    "Vianden#s9",
+    "Vianden#s7",
+    "Vianden#s18"
+   ]
+  },
+  {
+   "id": "q15",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Monaco#s3",
+    "Monaco#s14",
+    "Monaco#s5",
+    "Monaco#s21",
+    "Monaco#s0"
+   ]
+  },
+  {
+   "id": "q16",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Cologne#s29",
+    "Cologne#s31",
+    "Cologne#s30",
+    "Cologne#s25",
+    "Cologne#s28"
+   ]
+  },
+  {
+   "id": "q17",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Liechtenstein#s6",
+    "Saint Gallen#s2",
+    "Liechtenstein#s23",
+    "Liechtenstein#s7",
+    "Vaduz#s2"
+   ]
+  },
+  {
+   "id": "q18",
+   "type": "multi",
+   "group_ranks": [
+    4,
+    2
+   ],
+   "first_rank": 2,
+   "all_found_rank": 4,
+   "top5": [
+    "Vaduz#s8",
+    "Liechtenstein#s6",
+    "Liechtenstein#s12",
+    "Monaco#s3",
+    "Monaco#s14"
+   ]
+  },
+  {
+   "id": "q19",
+   "type": "multi",
+   "group_ranks": [
+    2,
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 2,
+   "top5": [
+    "Pisa#s3",
+    "Florence#s5",
+    "Pisa#s4",
+    "Leonardo da Vinci-Fiumicino Airport#s4",
+    "Pisa#s2"
+   ]
+  },
+  {
+   "id": "q21",
+   "type": "conflict",
+   "group_ranks": [
+    1,
+    7
+   ],
+   "first_rank": 1,
+   "all_found_rank": 7,
+   "top5": [
+    "Florence#s5",
+    "Tuscany#s5",
+    "Prato#s2",
+    "Arezzo#s2",
+    "Florence#s6"
+   ]
+  },
+  {
+   "id": "q22",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Munich/Altstadt#s5",
+    "Munich/Altstadt#s0",
+    "Munich/Altstadt#s6",
+    "Munich#s2",
+    "Munich/Altstadt#s15"
+   ]
+  },
+  {
+   "id": "q23",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Paris/1st arrondissement#s7",
+    "Paris#s38",
+    "Paris#s36",
+    "Paris#s37",
+    "Versailles#s6"
+   ]
+  },
+  {
+   "id": "q24",
+   "type": "fact",
+   "group_ranks": [
+    3
+   ],
+   "first_rank": 3,
+   "all_found_rank": 3,
+   "top5": [
+    "Paris#s36",
+    "Paris/1st arrondissement#s7",
+    "Paris#s38",
+    "Paris/3rd arrondissement#s2",
+    "Paris/7th arrondissement#s3"
+   ]
+  },
+  {
+   "id": "q25",
+   "type": "fact",
+   "group_ranks": [
+    10
+   ],
+   "first_rank": 10,
+   "all_found_rank": 10,
+   "top5": [
+    "Figueres#s6",
+    "Figueres#s1",
+    "Figueres#s21",
+    "Costa Brava#s10",
+    "Cadaqués#s4"
+   ]
+  },
+  {
+   "id": "q26",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Berlin/Mitte#s19",
+    "Berlin/Mitte#s20",
+    "Berlin/Mitte#s21",
+    "Berlin/Mitte#s9",
+    "Berlin/Mitte#s7"
+   ]
+  },
+  {
+   "id": "q27",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Vienna#s45",
+    "Vienna#s46",
+    "Vienna/Innere Stadt#s33",
+    "Austria#s36",
+    "Vienna/Innere Stadt#s34"
+   ]
+  },
+  {
+   "id": "q28",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Vienna#s42",
+    "Austria#s33",
+    "Austria#s31",
+    "Vienna#s43",
+    "Austria#s48"
+   ]
+  },
+  {
+   "id": "q29",
+   "type": "multi",
+   "group_ranks": [
+    4,
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 4,
+   "top5": [
+    "Lisbon#s16",
+    "Lisbon#s17",
+    "Lyon#s20",
+    "Lyon#s18",
+    "Lyon#s13"
+   ]
+  },
+  {
+   "id": "q30",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Vienna#s46",
+    "Vienna#s45",
+    "Austria#s36",
+    "Vienna/Outer West#s12",
+    "Vienna/Wieden#s10"
+   ]
+  },
+  {
+   "id": "q32",
+   "type": "conflict",
+   "group_ranks": [
+    3,
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 3,
+   "top5": [
+    "Vienna#s42",
+    "Austria#s33",
+    "Austria#s31",
+    "Vienna#s43",
+    "Berlin#s67"
+   ]
+  },
+  {
+   "id": "q33",
+   "type": "multi",
+   "group_ranks": [
+    3,
+    2
+   ],
+   "first_rank": 2,
+   "all_found_rank": 3,
+   "top5": [
+    "Munich#s36",
+    "Salzburg#s8",
+    "Munich/Altstadt#s5",
+    "Salzburg#s6",
+    "Salzburg#s7"
+   ]
+  },
+  {
+   "id": "q34",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Andorra#s4",
+    "Andorra#s20",
+    "Andorra#s0",
+    "Andorra#s2",
+    "Andorra#s5"
+   ]
+  },
+  {
+   "id": "q35",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Skye#s6",
+    "Portree#s1",
+    "Stein (Skye)#s1",
+    "Uig#s1",
+    "Sligachan#s1"
+   ]
+  },
+  {
+   "id": "q36",
+   "type": "multi",
+   "group_ranks": [
+    2,
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 2,
+   "top5": [
+    "Andorra#s4",
+    "Monaco#s3",
+    "Andorra#s7",
+    "Andorra#s23",
+    "Monaco#s5"
+   ]
+  },
+  {
+   "id": "q37",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Skye#s12",
+    "Glenbrittle#s2",
+    "Benbecula#s12",
+    "Scotland#s64",
+    "Carbost#s2"
+   ]
+  },
+  {
+   "id": "q39",
+   "type": "exact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Amsterdam#s43",
+    "Amsterdam#s54",
+    "Amsterdam#s51",
+    "Amsterdam#s44",
+    "Netherlands#s61"
+   ]
+  },
+  {
+   "id": "q40",
+   "type": "fact",
+   "group_ranks": [
+    1
+   ],
+   "first_rank": 1,
+   "all_found_rank": 1,
+   "top5": [
+    "Amsterdam#s43",
+    "Amsterdam/Binnenstad#s21",
+    "Amsterdam/Binnenstad#s18",
+    "Amsterdam#s54",
+    "Amsterdam/Jordaan#s7"
+   ]
+  }
+ ]
+}

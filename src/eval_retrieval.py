@@ -3,7 +3,7 @@ import os
 import sys
 from datetime import datetime
 
-from search import vector_search
+from retrieve import search
 
 CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
 GOLD_PATH = f"evals/gold_{CHUNK_SET}.json"
@@ -22,7 +22,7 @@ for qid, g in gold.items():
     if g["type"] == "none":
         continue  # no correct chunk to find
 
-    results = vector_search(g["question"], k=MAX_K)
+    results = search(g["question"], k=MAX_K)
     ranked_ids = [chunk["chunk_id"] for chunk, _ in results]
 
     # Best rank for each answer group (one group per source article)

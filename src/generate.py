@@ -4,7 +4,8 @@ import time
 from google.genai import types
 from pydantic import BaseModel
 
-from search import client, vector_search
+from retrieve import search
+from search import client
 
 LLM_MODEL = "gemini-3.5-flash"
 TOP_K = 5
@@ -41,7 +42,7 @@ def format_sources(results):
 
 def ask(question, k=TOP_K):
     t0 = time.time()
-    results = vector_search(question, k=k)
+        results = search(question, k=k)
     t1 = time.time()
 
     response = client.models.generate_content(

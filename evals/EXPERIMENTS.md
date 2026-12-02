@@ -226,3 +226,51 @@ Results (corrected baseline -> v2)
 
 Caveat: single run; answers vary between runs. Re-run to confirm.
 
+
+
+
+
+\## Experiment 3: Query expansion (rejected)
+
+Date: 2026-12-02. Goal: fix q21 (Pisa's competing airport advice never retrieved).
+
+
+
+Method: a small model (gemini-3.5-flash-lite) rewrites the question into 3 extra search
+
+queries; all 4 are searched and merged with Reciprocal Rank Fusion (RRF).
+
+Variant: original question's vote counted double (ORIGINAL\_WEIGHT = 2.0).
+
+
+
+Retrieval on 36 questions
+
+\- Plain vector:          recall@1 \_\_%, recall@5 \_\_%, MRR \_\_
+
+\- Expanded:              recall@1 64%, recall@5 92%, recall@10 100%
+
+\- Expanded, original x2: recall@1 58%, recall@5 92%, MRR 0.849
+
+
+
+What happened
+
+\- Partly helped q21: Pisa chunk rank 15 -> 7 (still outside top 5); x2 weighting pushed it to 12.
+
+\- Hurt easy questions through query drift: q25 rank 1 -> 10 (8 with x2), q11 4 -> 6,
+
+&#x20; q33 became a miss with x2. When several rewrites agree on a different chunk,
+
+&#x20; they outvote the original question even at double weight.
+
+\- Adds an extra model call and 1-2 s per question.
+
+
+
+Decision: keep plain vector search. q21 stays a known limitation
+
+(cross-document conflicts the question doesn't name).
+
+Code kept in src/expand.py; switch with SEARCH\_MODE=expanded.
+
