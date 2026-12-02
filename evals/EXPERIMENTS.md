@@ -182,3 +182,47 @@ e.g. metro station names (Paris), airport codes (Nice), some prices (Amsterdam).
 
 Next experiment: improve the answer prompt for q25 and q40 without breaking refusals.
 
+
+
+
+
+\## Experiment 2: Answer prompt v2 (my rules)
+
+Date: 2026-12-02. Same as corrected baseline, but two new prompt rules:
+
+\- Before deciding the answer isn't in the sources, check whether a source answers it
+
+&#x20; indirectly. General knowledge may connect the question's words to the sources
+
+&#x20; (e.g. Dali was a surrealist), but facts about places, prices, times or rules must
+
+&#x20; come from the sources.
+
+\- Lead with what the person most needs to know; correct mistaken assumptions in the
+
+&#x20; first sentence.
+
+
+
+Prediction (before running): q25 and q40 improve; risk that q38 or q31 stop being declined.
+
+
+
+Results (corrected baseline -> v2)
+
+\- Answer accuracy 93% -> 99%, fully correct 92% -> 97%
+
+\- Wrongful refusals 1 -> 0, refusal accuracy 100% -> 100%
+
+\- Invalid citations 0 -> 0, average time 4.0s -> 4.8s
+
+\- Fixed: q25 (surrealist -> Dali/Figueres), q40 (leads with the cannabis point)
+
+\- Guardrail held: q38 and q31 still declined
+
+\- Remaining: q21 partial (retrieval never finds the Pisa chunk)
+
+
+
+Caveat: single run; answers vary between runs. Re-run to confirm.
+

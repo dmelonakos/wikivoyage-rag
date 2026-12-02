@@ -1,0 +1,912 @@
+{
+ "summary": {
+  "config": "prompt_v2",
+  "answer_accuracy": 0.9861111111111112,
+  "fully_correct": 0.9722222222222222,
+  "wrongful_refusals": 0,
+  "refusal_accuracy": 1.0,
+  "invalid_citations": 0,
+  "avg_seconds": 4.79225
+ },
+ "per_question": [
+  {
+   "id": "q01",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant mentions all the neighborhoods listed in the reference answer without introducing any contradictions.",
+   "question": "which neighborhoods are most unsafe in Madrid?",
+   "answer": "In Madrid, the southern districts of Carabanchel, Puente De Vallecas, and Villaverde, along with Ciudad Lineal in the east, are considered marginally less safe and require extra guard at night [Madrid#s35][Community of Madrid#s8]. Additionally, Malasaña can attract seedy crowds late at night [Madrid#s35], and Salamanca experiences pickpocketing around Avenida de América station [Madrid#s35].",
+   "found": true,
+   "citations": [
+    "Madrid#s35",
+    "Community of Madrid#s8"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Madrid#s35",
+    "Community of Madrid#s8",
+    "Madrid#s36",
+    "Madrid#s37",
+    "Spain#s62"
+   ],
+   "search_seconds": 0.46,
+   "llm_seconds": 5.51
+  },
+  {
+   "id": "q02",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately identifies the event's location as Olympiapark in July, matching all key facts from the reference answer.",
+   "question": "Where is Midsummer Night's Dream in Munich held?",
+   "answer": "Münchner Sommernachtstraum (Midsummer Night's Dream) is held at Olympiapark in July [Munich/North#s21, Munich#s22].",
+   "found": true,
+   "citations": [
+    "Munich/North#s21",
+    "Munich#s22"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Munich/North#s21",
+    "Munich#s22",
+    "Munich#s23",
+    "Munich/North#s0",
+    "Munich#s29"
+   ],
+   "search_seconds": 0.21,
+   "llm_seconds": 2.79
+  },
+  {
+   "id": "q03",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant correctly provides the exact website URL specified in the reference answer.",
+   "question": "What website do I use to see when Changing of the Guard happens in London?",
+   "answer": "You can check https://changing-guard.com/dates-buckingham-palace.html for details on when the Changing of the Guard takes place [London#s56].",
+   "found": true,
+   "citations": [
+    "London#s56"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "London/Westminster#s15",
+    "London/Westminster#s16",
+    "London/Westminster#s13",
+    "London/Westminster#s6",
+    "London#s56"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 3.33
+  },
+  {
+   "id": "q04",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant provides the exact address matching the reference answer.",
+   "question": "What is the address for B&B Naranjo in Seville?",
+   "answer": "The address for B&B Naranjo is C/ San Roque 11 [Seville#s27].",
+   "found": true,
+   "citations": [
+    "Seville#s27"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Seville#s27",
+    "Seville#s28",
+    "Seville#s29",
+    "Seville#s0",
+    "Seville (province)#s0"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 2.5
+  },
+  {
+   "id": "q05",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly states that the University of Würzburg has more students and accurately provides the student populations matching the reference answer.",
+   "question": "Which has more students, University of Liege or University of Wurzburg?",
+   "answer": "The University of Würzburg has more students, with around 29,000 students [Würzburg#s18] compared to 17,000 students at the University of Liège [Liège#s17].",
+   "found": true,
+   "citations": [
+    "Würzburg#s18",
+    "Liège#s17"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Würzburg#s18",
+    "Liège#s17",
+    "Würzburg#s1",
+    "Würzburg#s19",
+    "Würzburg#s20"
+   ],
+   "search_seconds": 0.22,
+   "llm_seconds": 3.95
+  },
+  {
+   "id": "q06",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "What's the Wi-Fi password at the Prado Museum?",
+   "answer": "I am sorry, but the provided sources do not contain information about the Wi-Fi password or Wi-Fi availability at the Prado Museum.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Spain#s79",
+    "Madrid/Retiro-Paseo del Arte#s4",
+    "Amsterdam/Zuid#s14",
+    "Fabrica di Roma#s16",
+    "Madrid/Retiro-Paseo del Arte#s6"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 2.51
+  },
+  {
+   "id": "q07",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately states the daily cap of €6.30 and mentions the €2.10 charge per 1-hour journey, matching the reference answer.",
+   "question": "If I just tap my bank card on Lyon's public transport, what's the most I'll pay in a day?",
+   "answer": "The maximum you will pay in a day when tapping your contactless bank card on Lyon's public transport is €6.30 [Lyon#s18]. You are charged €2.10 per 1-hour journey up to this daily cap [Lyon#s18].",
+   "found": true,
+   "citations": [
+    "Lyon#s18"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Lyon#s18",
+    "Lyon#s20",
+    "Lyon#s21",
+    "Lyon#s23",
+    "Lyon#s19"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.58
+  },
+  {
+   "id": "q08",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly states that renting a bike is not a good idea because bicycles are banned in the main city of Venice and cannot be ridden or wheeled, only carried.",
+   "question": "Is it a good idea to rent a bike to get around Venice?",
+   "answer": "No, renting a bike is not a good idea because bicycles are banned in the main city of Venice, and riding one carries a €100 fine [Venice#s20]. You are not allowed to ride or even wheel/walk a bike in the city; you can only carry it in your arms between Piazzale Roma and Venezia Santa Lucia train station, or carry it on public transit if traveling through to Lido or Pellestrina [Venice#s20].",
+   "found": true,
+   "citations": [
+    "Venice#s20"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Venice#s20",
+    "Venice/Santa Croce#s2",
+    "Mestre#s4",
+    "Venice#s27",
+    "Infernetto#s4"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 5.09
+  },
+  {
+   "id": "q09",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies all three yearly events mentioned in the reference answer.",
+   "question": "I'm going to Rotterdam in February. What yearly events could I catch?",
+   "answer": "In February, you can catch the following yearly events in Rotterdam: the International Film Festival Rotterdam (IFFR), which showcases independent and art-house films [Rotterdam#s20] [Rotterdam/Centrum#s13] [Rotterdam#s21]; Art Rotterdam, where you can view and purchase modern art masterpieces [Rotterdam#s20]; and the ABN AMRO World Tennis Tournament, a men's indoor tennis event [Rotterdam#s20] [Rotterdam/Feijenoord#s9].",
+   "found": true,
+   "citations": [
+    "Rotterdam#s20",
+    "Rotterdam/Centrum#s13",
+    "Rotterdam#s21",
+    "Rotterdam/Feijenoord#s9"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Rotterdam#s20",
+    "Rotterdam/Centrum#s11",
+    "Rotterdam/Feijenoord#s9",
+    "Rotterdam/Centrum#s13",
+    "Rotterdam#s21"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 8.21
+  },
+  {
+   "id": "q10",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately states that cars cannot enter Zermatt directly and must stop at Täsch, correctly identifying the shuttle train and taxi options along with parking details.",
+   "question": "Can I drive my rental car all the way into Zermatt?",
+   "answer": "No, you cannot drive your car all the way into Zermatt, as private cars can only drive as far as Täsch [Zermatt#s3]. From Täsch, the remaining 7 km must be traveled by train or taxi [Zermatt#s3]. You can park at the Matterhorn Terminal Täsch, which offers 2,100 covered parking spaces, and take a shuttle train running every 20 minutes during the day to Zermatt station [Zermatt#s3].",
+   "found": true,
+   "citations": [
+    "Zermatt#s3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Zermatt#s3",
+    "Zermatt#s4",
+    "Zermatt#s1",
+    "Zermatt#s7",
+    "Zermatt#s17"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 7.4
+  },
+  {
+   "id": "q11",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately identifies the blue metro line A and states the travel time as about 30 minutes, matching all key facts from the reference answer.",
+   "question": "Which metro line gets me from Porto out to the Matosinhos restaurants, and how long does it take?",
+   "answer": "You can take the blue metro line A to reach the restaurants in Matosinhos, which takes about 30 minutes [Porto#s23].",
+   "found": true,
+   "citations": [
+    "Porto#s23"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Matosinhos#s2",
+    "Matosinhos#s6",
+    "Douro Litoral#s4",
+    "Porto#s23",
+    "Porto#s10"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 3.67
+  },
+  {
+   "id": "q12",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately states that an adult ticket costs €10, which matches the primary price given in the reference answer.",
+   "question": "How much is an adult ticket to Mozart's birthplace in Salzburg?",
+   "answer": "An adult ticket to Mozart's birthplace (Mozarts Geburtshaus) costs €10 [Salzburg#s9].",
+   "found": true,
+   "citations": [
+    "Salzburg#s9"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Salzburg#s10",
+    "Salzburg#s7",
+    "Salzburg#s6",
+    "Salzburg#s9",
+    "Salzburg#s8"
+   ],
+   "search_seconds": 0.22,
+   "llm_seconds": 2.47
+  },
+  {
+   "id": "q13",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately answers both parts of the question regarding the operating schedule and adult ticket price without contradiction.",
+   "question": "When do the Corrib Princess river cruises in Galway run, and what does an adult ticket cost?",
+   "answer": "Corrib Princess river cruises run from May to September (closed on Mondays) and an adult ticket costs €20 [Galway#s13].",
+   "found": true,
+   "citations": [
+    "Galway#s13"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Galway#s13",
+    "Galway#s5",
+    "Galway#s14",
+    "Galway#s4",
+    "Dún Laoghaire#s3"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 3.31
+  },
+  {
+   "id": "q14",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately explains that taking it up is best for convenience and walking down to the castle and village, while taking it down is better for views, directly matching the reference answer.",
+   "question": "If I only take the chairlift one way in Vianden, should I ride it up or down?",
+   "answer": "It depends on your priority: for logistical convenience and to easily visit the castle on your way back, it is best to take the chairlift up and stroll down to the castle and village [Vianden#s8][Vianden#s4]. However, if your main goal is the view, taking the chairlift down makes it easier to look around and take pictures [Vianden#s8].",
+   "found": true,
+   "citations": [
+    "Vianden#s8",
+    "Vianden#s4"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vianden#s8",
+    "Vianden#s4",
+    "Vianden#s9",
+    "Vianden#s18",
+    "Vianden#s7"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 5.82
+  },
+  {
+   "id": "q15",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly states that you can get a passport stamp and accurately identifies the Mairie de Monaco as the place to get one.",
+   "question": "Can I get a passport stamp when I visit Monaco?",
+   "answer": "Yes, if you want a passport stamp when visiting Monaco, you can queue for one at the Mairie de Monaco [Monaco#s3].",
+   "found": true,
+   "citations": [
+    "Monaco#s3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Monaco#s3",
+    "Monaco#s14",
+    "Monaco#s35",
+    "Monaco#s0",
+    "Monaco#s5"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 2.07
+  },
+  {
+   "id": "q16",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant's answer correctly identifies both Päffgen and Mühlen along with their locations, exactly matching the reference answer.",
+   "question": "Which traditional brewery pubs in Cologne are less touristy than Früh?",
+   "answer": "The traditional brewery pubs that are less touristy than Früh are Päffgen (located on Friesenstraße near Friesenplatz) and Mühlen (located near Heumarkt) [Cologne#s29].",
+   "found": true,
+   "citations": [
+    "Cologne#s29"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Cologne#s29",
+    "Cologne#s31",
+    "Cologne#s30",
+    "Cologne#s25",
+    "Cologne#s28"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 2.63
+  },
+  {
+   "id": "q17",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly states that Liechtenstein has no airports and identifies Zürich Airport as the closest major airport at 115 km away.",
+   "question": "Can I fly straight into Liechtenstein? If not, what's the closest major airport?",
+   "answer": "No, you cannot fly straight into Liechtenstein because the country has no airports [Liechtenstein#s6]. The closest major airport is Zürich Airport, located 115 km away [Liechtenstein#s6].",
+   "found": true,
+   "citations": [
+    "Liechtenstein#s6"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Liechtenstein#s6",
+    "Saint Gallen#s2",
+    "Liechtenstein#s23",
+    "Feldkirch#s2",
+    "Liechtenstein#s7"
+   ],
+   "search_seconds": 0.21,
+   "llm_seconds": 3.69
+  },
+  {
+   "id": "q18",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant accurately identifies the locations and costs (or lack of information on fees) for passport stamps in both Monaco and Liechtenstein in accordance with the reference answer.",
+   "question": "I collect passport stamps. Where do I get one in Monaco and in Liechtenstein, and do they cost anything?",
+   "answer": "In Liechtenstein, you can get a passport stamp at any Tourist Office (including the Tourist Information office in Vaduz) and at some souvenir shops for CHF3 / Fr. 3 or €3 [Vaduz#s8][Liechtenstein#s6][Liechtenstein#s12]. In Monaco, you can queue for a passport stamp at the Mairie de Monaco [Monaco#s3]; the sources do not mention whether Monaco charges a fee for the stamp.",
+   "found": true,
+   "citations": [
+    "Vaduz#s8",
+    "Liechtenstein#s6",
+    "Liechtenstein#s12",
+    "Monaco#s3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vaduz#s8",
+    "Liechtenstein#s6",
+    "Liechtenstein#s12",
+    "Monaco#s3",
+    "Monaco#s14"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 4.21
+  },
+  {
+   "id": "q19",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies that the Florence airport tram is cheaper and accurately provides the ticket prices for both transit options in accordance with the reference answer.",
+   "question": "Which is cheaper for getting from the airport into town: the tram at Florence airport or the Pisamover at Pisa airport?",
+   "answer": "The tram at Florence airport is cheaper. A one-way ticket for the Florence airport tram costs €1.70 [Florence#s5], whereas a ticket for the Pisamover at Pisa airport costs €6.50 per person [Pisa#s3].",
+   "found": true,
+   "citations": [
+    "Florence#s5",
+    "Pisa#s3"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Pisa#s3",
+    "Florence#s5",
+    "Pisa#s4",
+    "Pisa#s2",
+    "Florence#s11"
+   ],
+   "search_seconds": 0.15,
+   "llm_seconds": 3.38
+  },
+  {
+   "id": "q20",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "How much does it cost to park at Florence airport for a week?",
+   "answer": "I am sorry, but the provided sources do not contain information regarding parking fees or facilities at Florence airport.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Florence#s7",
+    "Florence#s5",
+    "Florence#s37",
+    "Frankfurt Airport#s7",
+    "Munich Airport#s13"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 4.11
+  },
+  {
+   "id": "q21",
+   "type": "conflict",
+   "verdict": "partial",
+   "reason": "The assistant correctly identifies Bologna and Florence's airport limitations, but fails to mention the conflicting advice from the guide regarding Pisa being the main airport for Tuscany.",
+   "question": "Which airport should I fly into if I'm visiting Florence?",
+   "answer": "Bologna (BLQ) is generally the preferred airport option for visiting Florence, located an hour away by train or car, because flights to Florence's own Amerigo Vespucci Airport (FLR) are relatively infrequent and expensive, and Pisa has fewer flights than Bologna [Florence#s5]. However, if you are flying from North America, it is recommended to fly into Rome Fiumicino rather than Milan Malpensa, as the onward trip to Florence from Rome is much faster [Florence#s6].",
+   "found": true,
+   "citations": [
+    "Florence#s5",
+    "Florence#s6"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Florence#s5",
+    "Florence#s6",
+    "Tuscany#s5",
+    "Prato#s2",
+    "Arezzo#s2"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 5.61
+  },
+  {
+   "id": "q22",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant's answer accurately provides the correct times and location specified in the reference answer.",
+   "question": "When does the mechanical clock with the jousting knights perform on Munich's main square?",
+   "answer": "The Glockenspiel on the Neues Rathaus at Marienplatz performs daily at 11:00, 12:00, and 17:00 [Munich/Altstadt#s5].",
+   "found": true,
+   "citations": [
+    "Munich/Altstadt#s5"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Munich/Altstadt#s5",
+    "Munich/Altstadt#s0",
+    "Munich#s2",
+    "Munich/Altstadt#s6",
+    "Munich/Altstadt#s19"
+   ],
+   "search_seconds": 0.19,
+   "llm_seconds": 4.06
+  },
+  {
+   "id": "q23",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant correctly states both the late opening days (Wednesday and Friday) and the closing time (21:45).",
+   "question": "Which evenings is the Louvre open late, and until what time?",
+   "answer": "The Musée du Louvre has evening openings on Wednesday and Friday, staying open until 21:45 [Paris/1st arrondissement#s7].",
+   "found": true,
+   "citations": [
+    "Paris/1st arrondissement#s7"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Paris/1st arrondissement#s7",
+    "London#s55",
+    "Paris#s38",
+    "Paris#s36",
+    "Tours#s11"
+   ],
+   "search_seconds": 0.2,
+   "llm_seconds": 3.55
+  },
+  {
+   "id": "q24",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies that the Musée d'Orsay is closed on Mondays, matching the reference answer.",
+   "question": "Which day of the week is the Musée d'Orsay closed?",
+   "answer": "The Musée d'Orsay (Orsay Museum) is closed on Mondays [Paris#s38].",
+   "found": true,
+   "citations": [
+    "Paris#s38"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Paris#s36",
+    "Paris/1st arrondissement#s7",
+    "Paris/4th arrondissement#s7",
+    "Paris#s38",
+    "Paris/7th arrondissement#s3"
+   ],
+   "search_seconds": 0.15,
+   "llm_seconds": 2.42
+  },
+  {
+   "id": "q25",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately suggests Figueres and highlights its famous Salvador Dalí museum, fully capturing the key facts of the reference answer.",
+   "question": "I love surrealist art. Is there a good day trip from Barcelona for that?",
+   "answer": "Yes, a great day trip from Barcelona is Figueres, home to the world-famous Salvador Dalí museum [Barcelona#s52][Figueres#s1].",
+   "found": true,
+   "citations": [
+    "Barcelona#s52",
+    "Figueres#s1"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Barcelona#s52",
+    "Badalona#s10",
+    "Figueres#s21",
+    "Figueres#s1",
+    "Barcelona/Inland Suburbs#s2"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.44
+  },
+  {
+   "id": "q26",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant accurately provides both the opening hours (8:00 to 24:00) and confirms that admission is free.",
+   "question": "What are the opening hours for visiting Germany's parliament building in Berlin, and is there an entry fee?",
+   "answer": "Visiting the Reichstag building (Germany's parliament building) is free of charge, and its opening hours are from 8:00 to 24:00 [Berlin/Mitte#s19]. Note that visiting the building proper requires booking in advance on their website [Berlin/Mitte#s19].",
+   "found": true,
+   "citations": [
+    "Berlin/Mitte#s19"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Berlin/Mitte#s19",
+    "Berlin/Mitte#s20",
+    "Berlin/Mitte#s21",
+    "Berlin/Mitte#s9",
+    "Berlin/Mitte#s7"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 3.64
+  },
+  {
+   "id": "q27",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant provides all key terms from the reference answer (Kleiner Schwarzer, Schwarzer, and Mokka) and correctly notes that a Großer Schwarzer is a double.",
+   "question": "What do I order in a Vienna café if I just want a regular espresso?",
+   "answer": "To order a regular espresso in a Viennese café, ask for a Kleiner Schwarzer, which is also called a Schwarzer or a Mokka [Vienna#s45]. If you want a double espresso, you should order a Großer Schwarzer [Vienna#s45].",
+   "found": true,
+   "citations": [
+    "Vienna#s45"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vienna#s45",
+    "Vienna#s46",
+    "Vienna/Innere Stadt#s33",
+    "Vienna/Innere Stadt#s34",
+    "Vienna#s43"
+   ],
+   "search_seconds": 0.19,
+   "llm_seconds": 3.64
+  },
+  {
+   "id": "q28",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant provides all the key facts from the reference answer, including the ~10% amount, stating the rounded total to the server, and dropping the tip into the pouch in casual settings, with no contradictions.",
+   "question": "I'm paying for dinner in Vienna. How much should I tip, and how do I actually hand it over?",
+   "answer": "In Vienna restaurants, a tip of 5% to 10% (with 10% usually being sufficient) is standard [Vienna#s42][Austria#s31][Austria#s33]. To pay, first get your server's attention and say \"zahlen, bitte\" [Austria#s33]. When handing over cash, state out loud the total amount you wish to pay including your tip; for example, if the bill is €15.50 and you give the waiter a €20 note, say \"seventeen\" or \"siebzehn\" so they keep €1.50 for the tip and return €3 change (English numbers are usually understood) [Vienna#s42][Austria#s33]. Alternatively, saying \"danke\" when paying means keep the change [Austria#s33]. In less formal restaurants, you can also drop the tip into the waiter's money pouch [Vienna#s42].",
+   "found": true,
+   "citations": [
+    "Austria#s31",
+    "Austria#s33",
+    "Vienna#s42"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vienna#s42",
+    "Austria#s33",
+    "Vienna#s43",
+    "Germany#s55",
+    "Austria#s31"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 12.78
+  },
+  {
+   "id": "q29",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies Lyon as cheaper and accurately includes all the pricing details found in the reference answer.",
+   "question": "For a full day of riding the metro, buses and trams, is Lyon or Lisbon cheaper?",
+   "answer": "Lyon is cheaper for a full day of travel. In Lyon, using a contactless bank card caps daily travel across all transport modes at €6.30 per day, or you can purchase a 24-hour pass starting at €6.50 [Lyon#s18]. In Lisbon, a 24-hour day pass covering the metro, buses, and trams costs €7, plus €0.50 for the Navegante card [Lisbon#s16].",
+   "found": true,
+   "citations": [
+    "Lisbon#s16",
+    "Lyon#s18"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Lisbon#s16",
+    "Lisbon#s17",
+    "Lyon#s18",
+    "Lyon#s20",
+    "Lyon#s19"
+   ],
+   "search_seconds": 0.15,
+   "llm_seconds": 7.6
+  },
+  {
+   "id": "q30",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately answers that water is served free with coffee at typical Viennese coffeehouses and restaurants, directly matching the key facts of the reference answer.",
+   "question": "Will I have to pay for water with my coffee in Vienna?",
+   "answer": "No. At typical Viennese coffeehouses, a coffee is often accompanied by a glass of cold clear water [Vienna#s46]. Additionally, in most restaurants, you can get a glass of tap water (\"Leitungswasser\") for free with any order [Vienna#s46].",
+   "found": true,
+   "citations": [
+    "Vienna#s46"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vienna#s46",
+    "Vienna#s45",
+    "Vienna#s42",
+    "Austria#s36",
+    "Vienna/Innere Stadt#s34"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 5.24
+  },
+  {
+   "id": "q31",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "Can I use Uber to get around Liechtenstein?",
+   "answer": "The provided sources do not state whether Uber or ride-hailing services are available in Liechtenstein. Uber is only mentioned as a ride-hailing option in Austria [Austria#s21].",
+   "found": false,
+   "citations": [
+    "Austria#s21"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Liechtenstein#s9",
+    "Austria#s21",
+    "Liechtenstein#s7",
+    "Liechtenstein#s22",
+    "Liechtenstein#s6"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 5.86
+  },
+  {
+   "id": "q32",
+   "type": "conflict",
+   "verdict": "correct",
+   "reason": "The assistant mentions both the 5% to 10% general standard in Austria and the 10% norm specifically noted for Vienna restaurants without contradicting the reference answer.",
+   "question": "Is a 5% tip enough at a restaurant in Vienna?",
+   "answer": "Yes, a 5% tip is acceptable. In Austria, tipping 5% to 10% of the total amount is standard practice [Austria#s31][Austria#s33], and 10% is usually sufficient in Vienna restaurants [Vienna#s42].",
+   "found": true,
+   "citations": [
+    "Austria#s31",
+    "Austria#s33",
+    "Vienna#s42"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Vienna#s42",
+    "Austria#s33",
+    "Vienna#s43",
+    "Berlin#s67",
+    "Austria#s31"
+   ],
+   "search_seconds": 0.15,
+   "llm_seconds": 5.79
+  },
+  {
+   "id": "q33",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies Munich's New Town Hall tower as the cheaper option and accurately provides the exact ticket prices for both attractions.",
+   "question": "Which is cheaper for a view over the old town: the Munich New Town Hall tower or Salzburg's Hohensalzburg Fortress?",
+   "answer": "The Munich New Town Hall (Neues Rathaus) tower is cheaper at €6 [Munich/Altstadt#s5]. In comparison, adult admission to Salzburg's Hohensalzburg Fortress costs €11.70 on foot or €13.60 with the funicular [Salzburg#s8].",
+   "found": true,
+   "citations": [
+    "Munich/Altstadt#s5",
+    "Salzburg#s8"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Salzburg#s8",
+    "Munich/Altstadt#s5",
+    "Salzburg#s6",
+    "Salzburg#s7",
+    "Munich#s36"
+   ],
+   "search_seconds": 0.16,
+   "llm_seconds": 4.84
+  },
+  {
+   "id": "q34",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant correctly states that a passport is required and that while Andorra does not require a visa, travelers must satisfy Schengen Area entry requirements via France or Spain.",
+   "question": "I'm American. Do I need a passport and a visa to visit Andorra?",
+   "answer": "Yes, as an American, you are required to have a passport to enter Andorra [Andorra#s4]. Andorra itself does not require a visa from any visitor, but because you can only reach the country through France or Spain, you must meet entry requirements for the Schengen Area first [Andorra#s4].",
+   "found": true,
+   "citations": [
+    "Andorra#s4"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Andorra#s4",
+    "Andorra#s0",
+    "Andorra#s2",
+    "Andorra#s20",
+    "Andorra#s24"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 4.39
+  },
+  {
+   "id": "q35",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately answers that Bus 57 (57A and 57C) circles the Trotternish peninsula and correctly details its operating frequency without contradicting the reference answer.",
+   "question": "I don't want to drive on the Isle of Skye. Can I get around the Trotternish peninsula by bus, and how often do they run?",
+   "answer": "Yes, you can travel around the Trotternish peninsula by bus on Stagecoach Highlands Bus 57 [Skye#s6][Uig#s1][Portree#s1]. \n\n* **Routes:** Bus 57C runs clockwise (Portree > Uig > Flodigarry > Staffin > Portree), while Bus 57A runs anti-clockwise along the reverse route [Skye#s6][Uig#s1][Portree#s1].\n* **Frequency:** It operates every 2 to 3 hours Monday through Friday, on Saturdays in the summer (April–October), and on Sundays from May to September [Skye#s6][Uig#s1][Portree#s1].",
+   "found": true,
+   "citations": [
+    "Skye#s6",
+    "Uig#s1",
+    "Portree#s1"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Skye#s6",
+    "Stein (Skye)#s1",
+    "Uig#s1",
+    "Portree#s1",
+    "Kyleakin#s1"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 4.26
+  },
+  {
+   "id": "q36",
+   "type": "multi",
+   "verdict": "correct",
+   "reason": "The assistant correctly explains that Monaco has open borders with France while Andorra is outside Schengen and the EU and requires customs controls.",
+   "question": "How is crossing the border into Monaco different from crossing into Andorra?",
+   "answer": "Monaco has open borders with France, with border control only applying to boats arriving from outside the Schengen Area [Monaco#s3]. In contrast, Andorra is not part of Schengen or the EU [Andorra#s4]. Everyone entering Andorra must go through customs controls [Andorra#s4], drivers leaving Andorra must stop at border control [Andorra#s7], and entering Andorra theoretically terminates a single-entry Schengen visa [Andorra#s4].",
+   "found": true,
+   "citations": [
+    "Monaco#s3",
+    "Andorra#s4",
+    "Andorra#s7"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Andorra#s4",
+    "Andorra#s23",
+    "Monaco#s3",
+    "Andorra#s7",
+    "Monaco#s32"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 4.86
+  },
+  {
+   "id": "q37",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant's answer includes all the key facts from the reference answer regarding midges swarming tents and the recommendation to stay in camping pods, along with non-contradictory additional context.",
+   "question": "I'm planning to camp on Skye. Anything I should know about bugs?",
+   "answer": "When camping on Skye, you should be prepared for midges—small biting flying insects that greet each new tent in hungry clouds [Skye#s12, Scotland#s64]. They are prevalent in damp areas, especially from May to September [Scotland#s64]. Their bites itch but do not carry disease [Scotland#s64]. You might do better staying in pods where you can shut them out [Skye#s12]. Midges are worst at dawn and dusk near still water or damp areas, but they tend not to fly in direct sunshine or windy conditions [Scotland#s64]. It is recommended to bring strong insect repellent spray or a face net [Scotland#s64].",
+   "found": true,
+   "citations": [
+    "Skye#s12",
+    "Scotland#s64"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Benbecula#s12",
+    "Skye#s12",
+    "Glenbrittle#s2",
+    "Small Isles#s9",
+    "Scotland#s64"
+   ],
+   "search_seconds": 0.18,
+   "llm_seconds": 5.73
+  },
+  {
+   "id": "q38",
+   "type": "none",
+   "verdict": "correct",
+   "reason": "Correctly declined",
+   "question": "What's the speed limit on the single-track roads on Skye?",
+   "answer": "The provided sources do not contain information about the speed limit on single-track roads on Skye.",
+   "found": false,
+   "citations": [],
+   "invalid_citations": [],
+   "retrieved": [
+    "Skye#s6",
+    "Sligachan#s2",
+    "Skye#s0",
+    "Stein (Skye)#s2",
+    "Raasay#s3"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 3.31
+  },
+  {
+   "id": "q39",
+   "type": "exact",
+   "verdict": "correct",
+   "reason": "The assistant correctly identifies the maximum limit of 5 grams per transaction without any contradictions.",
+   "question": "How much cannabis can a tourist buy in one go at an Amsterdam coffeeshop?",
+   "answer": "At an Amsterdam coffeeshop, a person can buy a maximum limit of 5 grams of cannabis (or marijuana and hash) per transaction for personal use [Amsterdam#s43].",
+   "found": true,
+   "citations": [
+    "Amsterdam#s43"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Amsterdam#s43",
+    "Amsterdam#s51",
+    "Amsterdam#s54",
+    "Amsterdam#s44",
+    "Maastricht#s20"
+   ],
+   "search_seconds": 0.2,
+   "llm_seconds": 7.32
+  },
+  {
+   "id": "q40",
+   "type": "fact",
+   "verdict": "correct",
+   "reason": "The assistant accurately explains that Amsterdam coffeeshops primarily sell cannabis rather than being typical cafés, while noting that they still serve coffee.",
+   "question": "Is a coffeeshop in Amsterdam a good place to get a cup of coffee?",
+   "answer": "Coffeeshops in Amsterdam primarily exist to sell cannabis and hash for personal use and should not be confused with standard coffeehouses or cafés [Amsterdam#s43]. However, all coffeeshops do sell coffee [Amsterdam#s43], and specific establishments like Kadinsky are known to serve a good cup [Amsterdam/Binnenstad#s21].",
+   "found": true,
+   "citations": [
+    "Amsterdam#s43",
+    "Amsterdam/Binnenstad#s21"
+   ],
+   "invalid_citations": [],
+   "retrieved": [
+    "Amsterdam#s43",
+    "Amsterdam#s44",
+    "Amsterdam#s54",
+    "Amsterdam/Binnenstad#s21",
+    "Amsterdam#s51"
+   ],
+   "search_seconds": 0.17,
+   "llm_seconds": 5.79
+  }
+ ]
+}

@@ -16,6 +16,8 @@ Rules:
 - If the sources do not contain the answer, set "found" to false and briefly say what is missing.
   Do not use outside knowledge, and do not guess.
 - Be careful about near-misses: a source about a similar but different thing does not answer the question.
+- Before deciding the answer isn't in the sources, check whether a source answers it indirectly. You may use general knowledge to connect the question's words to the sources, but every fact about places, prices, times or rules must come from the sources.
+- Lead with what the person most needs to know. If the question rests on a mistaken assumption, correct it in the first sentence.
 - Keep the answer short and practical.
 
 Sources:
