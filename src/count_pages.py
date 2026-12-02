@@ -1,7 +1,7 @@
-import bz2
-import xml.etree.ElementTree as ET
+import bz2 # allows us to read a zipped file
+import xml.etree.ElementTree as ET # read XML (structured text format)
 
-path = "data/raw/enwikivoyage.xml.bz2"
+path = "data/raw/enwikivoyage.xml.bz2" #file location
 
 total_pages = 0
 articles = 0

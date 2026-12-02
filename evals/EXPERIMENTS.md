@@ -106,3 +106,79 @@ Next steps
 
 4\. Hand-check 15 judge verdicts against my own grading.
 
+
+
+
+
+\## Test set expanded to 40 questions + corrected baseline
+
+Date: 2026-12-02. Config: section chunks, vector search, top 5, gemini-3.5-flash.
+
+
+
+New questions (q21-q40) target: conflicting sources, vague wording, non-English names,
+
+district articles, near-miss traps, and more unanswerable questions. New type: "conflict".
+
+
+
+Retrieval (35 answerable): recall@1 63%, recall@5 97%, recall@10 97%, MRR 0.891
+
+\- Vague wording was NOT hard for retrieval: "mechanical clock with jousting knights" found
+
+&#x20; the Glockenspiel at rank 1; "surrealist art" found Dali at rank 1.
+
+\- Only miss: q21 (Florence airport). The Pisa chunk ranked 15th; nothing in the question
+
+&#x20; points to Pisa.
+
+
+
+Test-set errors found and fixed
+
+\- q24: labeled "none", but Paris#s38 says "the Orsay Museum is closed on Mondays".
+
+&#x20; My check missed it because find\_in\_article.py cut lines at 200 characters.
+
+&#x20; Fixed the helper to show text around the match; changed q24 to a fact question.
+
+\- q40: reference said a flat "No", but the guide says coffeeshops do also sell coffee.
+
+&#x20; Reworded the reference answer.
+
+\- Lesson: 2 of 3 apparent system failures were labeling errors. Audit failures before
+
+&#x20; changing the system.
+
+
+
+Corrected baseline (answers): accuracy 93%, fully correct 92%, 1 wrongful refusal,
+
+refusal accuracy 100% (4/4), 0 invalid citations, 4.0s average.
+
+
+
+Remaining failures
+
+\- q25 (generation, too literal): Barcelona and Figueres chunks were retrieved, but the model
+
+&#x20; refused because the sources never say "surrealist".
+
+\- q40 (generation, inconsistent): one run mentioned cannabis, the next led with "yes".
+
+&#x20; Same system, different answers: single runs are noisy.
+
+\- q21 (retrieval): Pisa's competing advice is never retrieved, so the answer can't mention
+
+&#x20; the disagreement.
+
+
+
+Cleaning bugs noticed (not yet fixed): some templates are deleted along with useful text,
+
+e.g. metro station names (Paris), airport codes (Nice), some prices (Amsterdam).
+
+
+
+Next experiment: improve the answer prompt for q25 and q40 without breaking refusals.
+
