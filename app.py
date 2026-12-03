@@ -1,7 +1,8 @@
-import hmac
 import csv
+import hmac
 import os
 import random
+import re
 import sys
 
 # Defaults for the deployed app: the packaged 768-dim float16 index in deploy_data
@@ -15,6 +16,12 @@ from generate import ask
 from search import chunks
 
 MAX_QUESTIONS = 15  # per visit, to protect against runaway API costs
+
+# Turns "12" into "¹²"
+SUPERSCRIPT = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+# Matches a citation bracket like " [Zermatt#s3]" or " [Liechtenstein#s8, Vaduz#s3]"
+CITATION_RE = re.compile(r"\s*\[([^\[\]]*#[^\[\]]*)\]")
 
 
 @st.cache_resource
@@ -38,6 +45,42 @@ def pick_examples():
     return random.sample(example_pool(), 3)
 
 
+def number_citations(answer, lookup):
+    """Replace [chunk_id] tags with superscript numbers.
+    Returns the new text and the list of cited chunk IDs in number order."""
+    numbers = {}  # chunk_id -> its number
+
+    def replace(match):
+        marks = []
+        for cid in match.group(1).split(","):
+            cid = cid.strip()
+            if cid not in lookup:
+                continue  # ignore anything that isn't a real chunk
+            if cid not in numbers:
+                numbers[cid] = len(numbers) + 1
+            marks.append(str(numbers[cid]).translate(SUPERSCRIPT))
+        return ",".join(marks)
+
+    text = CITATION_RE.sub(replace, answer)
+    ordered = sorted(numbers, key=numbers.get)
+    return text, ordered
+
+
+def show_answer(msg, lookup):
+    """Draw one assistant answer with its numbered source list."""
+    if msg["found"]:
+        st.markdown(msg["content"])
+    else:
+        st.warning(msg["content"])
+    st.caption(msg["timing"])
+
+    for n, cid in enumerate(msg["sources"], start=1):
+        chunk = lookup[cid]
+        header, _, body = chunk["text"].partition("\n\n")  # first line is "Place > Section"
+        with st.expander(f"{n}. {header}  ({chunk['country']})"):
+            st.text(body)
+
+
 st.set_page_config(page_title="Western Europe Travel Assistant")
 
 
@@ -46,7 +89,6 @@ def check_password():
     """Return True if the visitor has entered the right password this visit."""
     password = os.environ.get("APP_PASSWORD")
     if not password:
-        # Fail closed: if no password is configured, don't open the app to everyone
         st.error("This app isn't configured yet. (No APP_PASSWORD secret set.)")
         return False
 
@@ -68,10 +110,25 @@ def check_password():
 
 
 if not check_password():
-    st.stop()  # stop here: nothing below this line runs until the password is right
+    st.stop()
 
-# ---------- Sidebar: how it works ----------
+# ---------- Session setup ----------
+if "messages" not in st.session_state:
+    st.session_state.messages = []  # the chat history
+if "examples" not in st.session_state:
+    st.session_state.examples = pick_examples()
+if "asked" not in st.session_state:
+    st.session_state.asked = 0
+
+lookup = chunk_lookup()
+
+# ---------- Sidebar ----------
 with st.sidebar:
+    if st.button("New chat"):
+        st.session_state.messages = []
+        st.session_state.examples = pick_examples()
+        st.rerun()
+
     st.header("How it works")
     st.markdown(
         "1. **Search:** your question is compared by meaning with 58,738 passages "
@@ -92,49 +149,50 @@ with st.sidebar:
 st.title("Western Europe Travel Assistant")
 st.caption("Answers from 5,242 Wikivoyage travel guides, with sources.")
 
-if "examples" not in st.session_state:
-    st.session_state.examples = pick_examples()
-if "asked" not in st.session_state:
-    st.session_state.asked = 0
+# Show the conversation so far
+for msg in st.session_state.messages:
+    with st.chat_message(msg["role"]):
+        if msg["role"] == "user":
+            st.markdown(msg["content"])
+        else:
+            show_answer(msg, lookup)
 
-st.write("Try an example:")
-example_clicked = False
-for i, example in enumerate(st.session_state.examples):
-    if st.button(example, key=f"example_{i}"):
-        st.session_state.question = example
-        example_clicked = True
+question = None
 
-if st.button("Show different examples"):
-    st.session_state.examples = pick_examples()
-    st.rerun()
+# Example buttons only when the chat is empty
+if not st.session_state.messages:
+    st.write("Try an example:")
+    for i, example in enumerate(st.session_state.examples):
+        if st.button(example, key=f"example_{i}"):
+            question = example
+    if st.button("Show different examples"):
+        st.session_state.examples = pick_examples()
+        st.rerun()
 
-with st.form("ask_form"):
-    st.text_input("Ask a travel question", key="question")
-    submitted = st.form_submit_button("Ask")
+typed = st.chat_input("Ask a travel question")
+if typed:
+    question = typed
 
-question = st.session_state.get("question", "")
-
-if (submitted or example_clicked) and question:
+if question:
     if st.session_state.asked >= MAX_QUESTIONS:
         st.info(f"This demo allows {MAX_QUESTIONS} questions per visit. Reload the page to continue.")
     else:
         st.session_state.asked += 1
+        st.session_state.messages.append({"role": "user", "content": question})
+        with st.chat_message("user"):
+            st.markdown(question)
 
-        with st.spinner("Searching the guide..."):
-            result = ask(question)
+        with st.chat_message("assistant"):
+            with st.spinner("Searching the guide..."):
+                result = ask(question)
+            text, sources = number_citations(result["answer"], lookup)
+            msg = {
+                "role": "assistant",
+                "content": text,
+                "found": result["found"],
+                "sources": sources,
+                "timing": f"Search {result['search_seconds']}s  |  Answer {result['llm_seconds']}s",
+            }
+            show_answer(msg, lookup)
 
-        if result["found"]:
-            st.markdown(result["answer"])
-        else:
-            st.warning(result["answer"])
-
-        st.caption(f"Search {result['search_seconds']}s  |  Answer {result['llm_seconds']}s")
-
-        if result["citations"]:
-            st.subheader("Sources")
-            lookup = chunk_lookup()
-            for cid in result["citations"]:
-                chunk = lookup.get(cid)
-                if chunk:
-                    with st.expander(f"{cid}  ({chunk['country']})"):
-                        st.text(chunk["text"])
+        st.session_state.messages.append(msg)
