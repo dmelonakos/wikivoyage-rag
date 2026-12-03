@@ -6,11 +6,12 @@ A question-answering system for travelers, built on 5,242 Wikivoyage articles. A
 
 
 
-\*\*Live demo:\*\* https://YOUR-APP-NAME.streamlit.app (password available on request)
+\*\*Live demo:\*\* https://wikivoyage-rag.streamlit.app (password available on request)
 
 
 
 !\[Screenshot of the app](docs/screenshot.png)
+
 !\[Screenshot of the app](docs/screenshot1.png)
 
 
