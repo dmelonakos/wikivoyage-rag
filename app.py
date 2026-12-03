@@ -13,6 +13,7 @@ sys.path.insert(0, "src")
 import streamlit as st
 
 from generate import ask
+from followup import standalone_question
 from search import chunks
 
 MAX_QUESTIONS = 15  # per visit, to protect against runaway API costs
@@ -68,6 +69,8 @@ def number_citations(answer, lookup):
 
 def show_answer(msg, lookup):
     """Draw one assistant answer with its numbered source list."""
+    if msg.get("rewritten"):
+        st.caption(f"Searched for: {msg['rewritten']}")
     if msg["found"]:
         st.markdown(msg["content"])
     else:
@@ -178,16 +181,19 @@ if question:
         st.info(f"This demo allows {MAX_QUESTIONS} questions per visit. Reload the page to continue.")
     else:
         st.session_state.asked += 1
+        history = list(st.session_state.messages)  # the conversation before this question
         st.session_state.messages.append({"role": "user", "content": question})
         with st.chat_message("user"):
             st.markdown(question)
 
         with st.chat_message("assistant"):
             with st.spinner("Searching the guide..."):
-                result = ask(question)
+                standalone = standalone_question(question, history)
+                result = ask(standalone)
             text, sources = number_citations(result["answer"], lookup)
             msg = {
                 "role": "assistant",
+                "rewritten": standalone if standalone != question else None,
                 "content": text,
                 "found": result["found"],
                 "sources": sources,

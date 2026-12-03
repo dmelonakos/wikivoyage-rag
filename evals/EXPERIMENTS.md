@@ -330,5 +330,31 @@ Date: 2026-12-03. Live at: https://wikivoyage.streamlit.app
 
 \- Cost protection: 15 questions per visit + limited Gemini prepaid balance / budget alert
 
+
+
+
+
+\## App features: chat, citations, follow-ups, password
+
+Date: 2026-12-03.
+
+\- Password screen (APP\_PASSWORD secret; fails closed if not set; constant-time comparison)
+
+\- Chat layout with history (st.session\_state), "New chat" button
+
+\- Citations shown as superscript numbers with a numbered source list underneath
+
+\- Follow-up questions: gemini-3.5-flash-lite rewrites each follow-up into a standalone
+
+&#x20; question using the last 3 exchanges; the rewritten question is shown as "Searched for".
+
+&#x20; Manually tested: Florence airport -> "how do I get from there to the city centre?";
+
+&#x20; Vienna tipping -> "what about Salzburg?"; standalone question left unchanged.
+
+\- Not yet covered by the automated tests: follow-up questions (the 40-question set has
+
+&#x20; only standalone questions).
+
 \- API key stored in Streamlit secrets, never in the repo
 
