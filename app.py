@@ -1,3 +1,4 @@
+import hmac
 import csv
 import os
 import random
@@ -38,6 +39,36 @@ def pick_examples():
 
 
 st.set_page_config(page_title="Western Europe Travel Assistant")
+
+
+# ---------- Password screen ----------
+def check_password():
+    """Return True if the visitor has entered the right password this visit."""
+    password = os.environ.get("APP_PASSWORD")
+    if not password:
+        # Fail closed: if no password is configured, don't open the app to everyone
+        st.error("This app isn't configured yet. (No APP_PASSWORD secret set.)")
+        return False
+
+    if st.session_state.get("authenticated"):
+        return True
+
+    st.title("Western Europe Travel Assistant")
+    with st.form("login"):
+        entered = st.text_input("Password", type="password")
+        submitted = st.form_submit_button("Enter")
+
+    if submitted:
+        if hmac.compare_digest(entered, password):
+            st.session_state.authenticated = True
+            st.rerun()
+        else:
+            st.error("Incorrect password.")
+    return False
+
+
+if not check_password():
+    st.stop()  # stop here: nothing below this line runs until the password is right
 
 # ---------- Sidebar: how it works ----------
 with st.sidebar:
