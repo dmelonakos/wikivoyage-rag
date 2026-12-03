@@ -314,3 +314,21 @@ Findings
 
 Decision: deploy 768 dims at float16 (2x smaller, no measured quality loss).
 
+
+
+
+
+\## Deployment
+
+Date: 2026-12-03. Live at: https://wikivoyage.streamlit.app
+
+\- Streamlit Community Cloud, deployed from GitHub (main branch, app.py)
+
+\- Index: 768-dim float16 embeddings split into 2 x 45 MB files + gzipped chunks (18.5 MB)
+
+\- Verified identical retrieval to the full-size index before deploying (recall@5 97%, MRR 0.874)
+
+\- Cost protection: 15 questions per visit + limited Gemini prepaid balance / budget alert
+
+\- API key stored in Streamlit secrets, never in the repo
+
