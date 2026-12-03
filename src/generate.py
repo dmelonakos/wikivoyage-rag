@@ -42,7 +42,7 @@ def format_sources(results):
 
 def ask(question, k=TOP_K):
     t0 = time.time()
-        results = search(question, k=k)
+    results = search(question, k=k)
     t1 = time.time()
 
     response = client.models.generate_content(
