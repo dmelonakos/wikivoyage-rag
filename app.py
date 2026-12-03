@@ -3,14 +3,17 @@ import os
 import random
 import sys
 
-# Use the section-based chunks, and let Python find our scripts in the src folder
-os.environ.setdefault("CHUNK_SET", "structured")
+# Defaults for the deployed app: the packaged 768-dim float16 index in deploy_data
+os.environ.setdefault("CHUNK_SET", "deploy")
+os.environ.setdefault("DATA_DIR", "deploy_data")
 sys.path.insert(0, "src")
 
 import streamlit as st
 
 from generate import ask
 from search import chunks
+
+MAX_QUESTIONS = 15  # per visit, to protect against runaway API costs
 
 
 @st.cache_resource
@@ -58,9 +61,10 @@ with st.sidebar:
 st.title("Western Europe Travel Assistant")
 st.caption("Answers from 5,242 Wikivoyage travel guides, with sources.")
 
-# Pick examples once per visit (a page reload starts a new visit)
 if "examples" not in st.session_state:
     st.session_state.examples = pick_examples()
+if "asked" not in st.session_state:
+    st.session_state.asked = 0
 
 st.write("Try an example:")
 example_clicked = False
@@ -73,7 +77,6 @@ if st.button("Show different examples"):
     st.session_state.examples = pick_examples()
     st.rerun()
 
-# A form lets the user press Enter to submit
 with st.form("ask_form"):
     st.text_input("Ask a travel question", key="question")
     submitted = st.form_submit_button("Ask")
@@ -81,21 +84,26 @@ with st.form("ask_form"):
 question = st.session_state.get("question", "")
 
 if (submitted or example_clicked) and question:
-    with st.spinner("Searching the guide..."):
-        result = ask(question)
-
-    if result["found"]:
-        st.markdown(result["answer"])
+    if st.session_state.asked >= MAX_QUESTIONS:
+        st.info(f"This demo allows {MAX_QUESTIONS} questions per visit. Reload the page to continue.")
     else:
-        st.warning(result["answer"])
+        st.session_state.asked += 1
 
-    st.caption(f"Search {result['search_seconds']}s  |  Answer {result['llm_seconds']}s")
+        with st.spinner("Searching the guide..."):
+            result = ask(question)
 
-    if result["citations"]:
-        st.subheader("Sources")
-        lookup = chunk_lookup()
-        for cid in result["citations"]:
-            chunk = lookup.get(cid)
-            if chunk:
-                with st.expander(f"{cid}  ({chunk['country']})"):
-                    st.text(chunk["text"])
+        if result["found"]:
+            st.markdown(result["answer"])
+        else:
+            st.warning(result["answer"])
+
+        st.caption(f"Search {result['search_seconds']}s  |  Answer {result['llm_seconds']}s")
+
+        if result["citations"]:
+            st.subheader("Sources")
+            lookup = chunk_lookup()
+            for cid in result["citations"]:
+                chunk = lookup.get(cid)
+                if chunk:
+                    with st.expander(f"{cid}  ({chunk['country']})"):
+                        st.text(chunk["text"])

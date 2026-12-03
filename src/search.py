@@ -1,3 +1,5 @@
+import glob
+import gzip
 import json
 import os
 import sys
@@ -7,20 +9,42 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+# Which chunk set and which folder to read from (set with environment variables)
 CHUNK_SET = os.environ.get("CHUNK_SET", "fixed")
-CHUNKS_PATH = f"data/processed/chunks_{CHUNK_SET}.jsonl"
-VECTORS_PATH = f"data/processed/embeddings_{CHUNK_SET}.npy"
-IDS_PATH = f"data/processed/embeddings_{CHUNK_SET}_ids.json"
+DATA_DIR = os.environ.get("DATA_DIR", "data/processed")
+
+CHUNKS_PATH = f"{DATA_DIR}/chunks_{CHUNK_SET}.jsonl"
+VECTORS_PATH = f"{DATA_DIR}/embeddings_{CHUNK_SET}.npy"
+IDS_PATH = f"{DATA_DIR}/embeddings_{CHUNK_SET}_ids.json"
 
 MODEL = "gemini-embedding-001"
 
 load_dotenv()
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
-with open(CHUNKS_PATH, encoding="utf-8") as f:
-    chunks = [json.loads(line) for line in f]
-vectors = np.load(VECTORS_PATH)
-DIMS = vectors.shape[1]  # vector length, read from the file (768 for full size, 256 when shrunk)
+
+def load_chunks():
+    """Read chunks from a .jsonl file, or from a compressed .jsonl.gz if that's what exists."""
+    if os.path.exists(CHUNKS_PATH):
+        f = open(CHUNKS_PATH, encoding="utf-8")
+    else:
+        f = gzip.open(CHUNKS_PATH + ".gz", "rt", encoding="utf-8")
+    with f:
+        return [json.loads(line) for line in f]
+
+
+def load_vectors():
+    """Read vectors from one .npy file, or join several _partN.npy files back together."""
+    if os.path.exists(VECTORS_PATH):
+        return np.load(VECTORS_PATH)
+    parts = sorted(glob.glob(f"{DATA_DIR}/embeddings_{CHUNK_SET}_part*.npy"))
+    return np.concatenate([np.load(p) for p in parts])
+
+
+chunks = load_chunks()
+vectors = load_vectors()
+DIMS = vectors.shape[1]  # vector length, read from the file
+
 with open(IDS_PATH, encoding="utf-8") as f:
     ids = json.load(f)
 
