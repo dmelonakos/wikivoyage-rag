@@ -3,6 +3,7 @@
 A question-answering system for travelers, built on 5,242 Wikivoyage articles. Ask a question in plain English; it finds the most relevant passages, and an AI model writes an answer that cites them. If the guide doesn't cover something, it says so instead of guessing.
 
 **Live demo:** https://wikivoyage-rag.streamlit.app (password available on request)
+**Demo video (2 min):** https://youtu.be/i0mTw81lwo8
 
 ![Screenshot of the app](docs/screenshot.png)
 
