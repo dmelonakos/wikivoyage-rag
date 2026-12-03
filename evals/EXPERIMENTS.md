@@ -246,7 +246,7 @@ Variant: original question's vote counted double (ORIGINAL\_WEIGHT = 2.0).
 
 Retrieval on 36 questions
 
-\- Plain vector:          recall@1 \_\_%, recall@5 \_\_%, MRR \_\_
+\- Plain vector:          recall@1 61%, recall@5 97%, MRR .874
 
 \- Expanded:              recall@1 64%, recall@5 92%, recall@10 100%
 
@@ -273,4 +273,44 @@ Decision: keep plain vector search. q21 stays a known limitation
 (cross-document conflicts the question doesn't name).
 
 Code kept in src/expand.py; switch with SEARCH\_MODE=expanded.
+
+
+
+
+
+\## Experiment 4: Shrinking the index for deployment
+
+Date: 2026-12-03. Goal: fit the 180 MB embeddings file under GitHub's 100 MB limit.
+
+Method: keep the first N dimensions (Matryoshka) and/or store at float16. 36 questions.
+
+
+
+| Version         | Size   | recall@1 | recall@5 | recall@10 | MRR   |
+
+|-----------------|--------|----------|----------|-----------|-------|
+
+| 768, float32    | 180 MB | 61%      | 97%      | 97%       | 0.874 |
+
+| 768, float16    |  90 MB | 61%      | 97%      | 97%       | 0.874 |
+
+| 512, float16    |  60 MB | 64%      | 92%      | 97%       | 0.908 |
+
+| 256, float16    |  30 MB | 53%      | 78%      | 86%       | 0.817 |
+
+
+
+Findings
+
+\- float16 is free: identical results to float32, question for question.
+
+\- Cutting dimensions is not: 256 dims lost 19 points of recall@5.
+
+\- First attempt changed two things at once (dims + precision); re-ran each separately
+
+&#x20; to find the cause.
+
+
+
+Decision: deploy 768 dims at float16 (2x smaller, no measured quality loss).
 

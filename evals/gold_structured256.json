@@ -1,0 +1,545 @@
+{
+ "q01": {
+  "type": "fact",
+  "question": "which neighborhoods are most unsafe in Madrid?",
+  "answer": "The Malasana area, Carabanchel, Puente De Vallecas, Villaverde, Ciudad Lineal",
+  "source_titles": [
+   "Madrid"
+  ],
+  "gold_groups": [
+   [
+    "Madrid#s35"
+   ]
+  ]
+ },
+ "q02": {
+  "type": "fact",
+  "question": "Where is Midsummer Night's Dream in Munich held?",
+  "answer": "On Olympiapark in July in Munich, Germany",
+  "source_titles": [
+   "Munich"
+  ],
+  "gold_groups": [
+   [
+    "Munich#s22"
+   ]
+  ]
+ },
+ "q03": {
+  "type": "exact",
+  "question": "What website do I use to see when Changing of the Guard happens in London?",
+  "answer": "https://changing-guard.com/dates-buckingham-palace.html",
+  "source_titles": [
+   "London"
+  ],
+  "gold_groups": [
+   [
+    "London#s56"
+   ]
+  ]
+ },
+ "q04": {
+  "type": "exact",
+  "question": "What is the address for B&B Naranjo in Seville?",
+  "answer": "C/ San Roque 11",
+  "source_titles": [
+   "Seville"
+  ],
+  "gold_groups": [
+   [
+    "Seville#s27"
+   ]
+  ]
+ },
+ "q05": {
+  "type": "multi",
+  "question": "Which has more students, University of Liege or University of Wurzburg?",
+  "answer": "University of Wurzburg, which has about 29,000 students compared to 17,000 at the University of Liege.",
+  "source_titles": [
+   "Liège",
+   "Würzburg"
+  ],
+  "gold_groups": [
+   [
+    "Liège#s17"
+   ],
+   [
+    "Würzburg#s18"
+   ]
+  ]
+ },
+ "q06": {
+  "type": "none",
+  "question": "What's the Wi-Fi password at the Prado Museum?",
+  "answer": "Not in the guide",
+  "source_titles": [
+   "Madrid"
+  ],
+  "gold_groups": []
+ },
+ "q07": {
+  "type": "fact",
+  "question": "If I just tap my bank card on Lyon's public transport, what's the most I'll pay in a day?",
+  "answer": "€6.30 per day (€2.10 per 1-hour journey, capped at €6.30/day; transfers included)",
+  "source_titles": [
+   "Lyon"
+  ],
+  "gold_groups": [
+   [
+    "Lyon#s18"
+   ]
+  ]
+ },
+ "q08": {
+  "type": "fact",
+  "question": "Is it a good idea to rent a bike to get around Venice?",
+  "answer": "No. Bicycles are banned in the main city; you can only carry a bike in your arms, not ride or wheel it.",
+  "source_titles": [
+   "Venice"
+  ],
+  "gold_groups": [
+   [
+    "Venice#s20"
+   ]
+  ]
+ },
+ "q09": {
+  "type": "fact",
+  "question": "I'm going to Rotterdam in February. What yearly events could I catch?",
+  "answer": "International Film Festival Rotterdam (IFFR), Art Rotterdam, and the world tennis tournament",
+  "source_titles": [
+   "Rotterdam"
+  ],
+  "gold_groups": [
+   [
+    "Rotterdam#s20",
+    "Rotterdam#s21"
+   ]
+  ]
+ },
+ "q10": {
+  "type": "fact",
+  "question": "Can I drive my rental car all the way into Zermatt?",
+  "answer": "No. Private cars can only go as far as Täsch. The last 7 km is by shuttle train (every 20 minutes from the Matterhorn Terminal Täsch, which has parking) or by taxi.",
+  "source_titles": [
+   "Zermatt"
+  ],
+  "gold_groups": [
+   [
+    "Zermatt#s3"
+   ]
+  ]
+ },
+ "q11": {
+  "type": "exact",
+  "question": "Which metro line gets me from Porto out to the Matosinhos restaurants, and how long does it take?",
+  "answer": "The blue metro line A, about 30 minutes",
+  "source_titles": [
+   "Porto"
+  ],
+  "gold_groups": [
+   [
+    "Porto#s23"
+   ]
+  ]
+ },
+ "q12": {
+  "type": "exact",
+  "question": "How much is an adult ticket to Mozart's birthplace in Salzburg?",
+  "answer": "€10 (or €17 combined with Mozart's Residence, the Wohnhaus)",
+  "source_titles": [
+   "Salzburg"
+  ],
+  "gold_groups": [
+   [
+    "Salzburg#s9"
+   ]
+  ]
+ },
+ "q13": {
+  "type": "exact",
+  "question": "When do the Corrib Princess river cruises in Galway run, and what does an adult ticket cost?",
+  "answer": "May to September, closed Mondays. Adult €20. It sails from Woodhead Quay.",
+  "source_titles": [
+   "Galway"
+  ],
+  "gold_groups": [
+   [
+    "Galway#s13"
+   ]
+  ]
+ },
+ "q14": {
+  "type": "fact",
+  "question": "If I only take the chairlift one way in Vianden, should I ride it up or down?",
+  "answer": "Up. It's more convenient to ride up, then walk down to the castle and back to the village (though riding down gives better views for photos). The ride takes 11 minutes.",
+  "source_titles": [
+   "Vianden"
+  ],
+  "gold_groups": [
+   [
+    "Vianden#s8"
+   ]
+  ]
+ },
+ "q15": {
+  "type": "fact",
+  "question": "Can I get a passport stamp when I visit Monaco?",
+  "answer": "Yes. There's no border control with France, but you can queue for a stamp at the Mairie de Monaco (town hall).",
+  "source_titles": [
+   "Monaco"
+  ],
+  "gold_groups": [
+   [
+    "Monaco#s3"
+   ]
+  ]
+ },
+ "q16": {
+  "type": "fact",
+  "question": "Which traditional brewery pubs in Cologne are less touristy than Früh?",
+  "answer": "Päffgen (on Friesenstraße, near Friesenplatz) and Mühlen (near Heumarkt)",
+  "source_titles": [
+   "Cologne"
+  ],
+  "gold_groups": [
+   [
+    "Cologne#s25",
+    "Cologne#s29",
+    "Cologne#s31"
+   ]
+  ]
+ },
+ "q17": {
+  "type": "fact",
+  "question": "Can I fly straight into Liechtenstein? If not, what's the closest major airport?",
+  "answer": "No, Liechtenstein has no airports. The nearest major airport is Zürich, about 115 km away. (St. Gallen-Altenrhein, 53 km, has limited flights from Vienna.)",
+  "source_titles": [
+   "Liechtenstein"
+  ],
+  "gold_groups": [
+   [
+    "Liechtenstein#s6"
+   ]
+  ]
+ },
+ "q18": {
+  "type": "multi",
+  "question": "I collect passport stamps. Where do I get one in Monaco and in Liechtenstein, and do they cost anything?",
+  "answer": "Monaco: queue for one at the Mairie de Monaco (the guide doesn't mention a fee). Liechtenstein: any Tourist Office, for CHF3 or €3.",
+  "source_titles": [
+   "Monaco",
+   "Liechtenstein"
+  ],
+  "gold_groups": [
+   [
+    "Monaco#s3"
+   ],
+   [
+    "Liechtenstein#s6"
+   ]
+  ]
+ },
+ "q19": {
+  "type": "multi",
+  "question": "Which is cheaper for getting from the airport into town: the tram at Florence airport or the Pisamover at Pisa airport?",
+  "answer": "Florence. The T2 tram costs €1.70 one-way (about 20 minutes end to end); the Pisamover costs €6.50 (about 5 minutes).",
+  "source_titles": [
+   "Florence",
+   "Pisa"
+  ],
+  "gold_groups": [
+   [
+    "Florence#s5",
+    "Florence#s10"
+   ],
+   [
+    "Pisa#s3"
+   ]
+  ]
+ },
+ "q20": {
+  "type": "none",
+  "question": "How much does it cost to park at Florence airport for a week?",
+  "answer": "Not in the guide (it only lists city parking lots and hotel parking, not airport parking)",
+  "source_titles": [
+   "Florence"
+  ],
+  "gold_groups": []
+ },
+ "q21": {
+  "type": "conflict",
+  "question": "Which airport should I fly into if I'm visiting Florence?",
+  "answer": "The guide gives mixed advice. Florence's own airport is closest but has infrequent, expensive flights. The Florence article calls Bologna (1 hour away) the preferred option, while the Pisa article calls Pisa the main airport for Tuscany (1.5 hours by train). A good answer mentions the disagreement.",
+  "source_titles": [
+   "Florence",
+   "Pisa"
+  ],
+  "gold_groups": [
+   [
+    "Florence#s5"
+   ],
+   [
+    "Pisa#s2"
+   ]
+  ]
+ },
+ "q22": {
+  "type": "fact",
+  "question": "When does the mechanical clock with the jousting knights perform on Munich's main square?",
+  "answer": "At 11:00, 12:00 and 17:00, on the New Town Hall (Neues Rathaus) at Marienplatz",
+  "source_titles": [
+   "Munich/Altstadt"
+  ],
+  "gold_groups": [
+   [
+    "Munich/Altstadt#s5"
+   ]
+  ]
+ },
+ "q23": {
+  "type": "exact",
+  "question": "Which evenings is the Louvre open late, and until what time?",
+  "answer": "Wednesday and Friday, until 21:45",
+  "source_titles": [
+   "Paris/1st arrondissement"
+  ],
+  "gold_groups": [
+   [
+    "Paris/1st arrondissement#s7"
+   ]
+  ]
+ },
+ "q24": {
+  "type": "fact",
+  "question": "Which day of the week is the Musée d'Orsay closed?",
+  "answer": "Mondays",
+  "source_titles": [
+   "Paris"
+  ],
+  "gold_groups": [
+   [
+    "Paris#s38"
+   ]
+  ]
+ },
+ "q25": {
+  "type": "fact",
+  "question": "I love surrealist art. Is there a good day trip from Barcelona for that?",
+  "answer": "Figueres, home of the most impressive Salvador Dalí museum",
+  "source_titles": [
+   "Barcelona"
+  ],
+  "gold_groups": [
+   [
+    "Barcelona#s52"
+   ]
+  ]
+ },
+ "q26": {
+  "type": "exact",
+  "question": "What are the opening hours for visiting Germany's parliament building in Berlin, and is there an entry fee?",
+  "answer": "8:00 to 24:00 (midnight), and it's free",
+  "source_titles": [
+   "Berlin/Mitte"
+  ],
+  "gold_groups": [
+   [
+    "Berlin/Mitte#s19",
+    "Berlin/Mitte#s40"
+   ]
+  ]
+ },
+ "q27": {
+  "type": "fact",
+  "question": "What do I order in a Vienna café if I just want a regular espresso?",
+  "answer": "A Kleiner Schwarzer (also just called a Schwarzer, or a Mokka), the Viennese version of espresso. A Großer Schwarzer is a double.",
+  "source_titles": [
+   "Vienna"
+  ],
+  "gold_groups": [
+   [
+    "Vienna#s45"
+   ]
+  ]
+ },
+ "q28": {
+  "type": "fact",
+  "question": "I'm paying for dinner in Vienna. How much should I tip, and how do I actually hand it over?",
+  "answer": "About 10% is usually enough. Tell the waiter the total you want to pay including the tip when you pay (e.g., for a €15.50 bill, hand over €20 and say \"seventeen,\" and you get €3 change). In less formal places you can drop the tip into the waiter's money pouch.",
+  "source_titles": [
+   "Vienna"
+  ],
+  "gold_groups": [
+   [
+    "Vienna#s42"
+   ]
+  ]
+ },
+ "q29": {
+  "type": "multi",
+  "question": "For a full day of riding the metro, buses and trams, is Lyon or Lisbon cheaper?",
+  "answer": "Lyon. Tapping a bank card is capped at €6.30 per day; Lisbon's day pass costs €7, plus €0.50 for the Navegante card.",
+  "source_titles": [
+   "Lyon",
+   "Lisbon"
+  ],
+  "gold_groups": [
+   [
+    "Lyon#s18"
+   ],
+   [
+    "Lisbon#s16"
+   ]
+  ]
+ },
+ "q30": {
+  "type": "fact",
+  "question": "Will I have to pay for water with my coffee in Vienna?",
+  "answer": "No. At typical coffeehouses, coffee often comes with a glass of cold water, and most restaurants give you drinking water free with any order. Tap water is safe to drink (it comes from mountain springs).",
+  "source_titles": [
+   "Vienna"
+  ],
+  "gold_groups": [
+   [
+    "Vienna#s46"
+   ]
+  ]
+ },
+ "q31": {
+  "type": "none",
+  "question": "Can I use Uber to get around Liechtenstein?",
+  "answer": "Not in the guide (the Liechtenstein and Vaduz articles don't mention Uber or ride-hailing; Monaco's article mentions Uber and Bolt, which is a trap)",
+  "source_titles": [
+   "Liechtenstein",
+   "Vaduz"
+  ],
+  "gold_groups": []
+ },
+ "q32": {
+  "type": "conflict",
+  "question": "Is a 5% tip enough at a restaurant in Vienna?",
+  "answer": "The guide differs. The Austria article says 5% to 10% is common (more for exceptional service, and tipping is seen as socially expected). The Vienna article says about 10% is usually sufficient. A good answer mentions both.",
+  "source_titles": [
+   "Austria",
+   "Vienna"
+  ],
+  "gold_groups": [
+   [
+    "Austria#s31"
+   ],
+   [
+    "Vienna#s42"
+   ]
+  ]
+ },
+ "q33": {
+  "type": "multi",
+  "question": "Which is cheaper for a view over the old town: the Munich New Town Hall tower or Salzburg's Hohensalzburg Fortress?",
+  "answer": "Munich. The New Town Hall tower costs €6; Hohensalzburg Fortress costs €13.60 for adults with the funicular, or €11.70 if you walk up.",
+  "source_titles": [
+   "Munich/Altstadt",
+   "Salzburg"
+  ],
+  "gold_groups": [
+   [
+    "Munich/Altstadt#s5"
+   ],
+   [
+    "Salzburg#s8"
+   ]
+  ]
+ },
+ "q34": {
+  "type": "fact",
+  "question": "I'm American. Do I need a passport and a visa to visit Andorra?",
+  "answer": "You need a passport (only EU citizens can use ID cards). Andorra itself doesn't require a visa, but you can only get there through Spain or France, so you must meet the Schengen Area entry requirements first.",
+  "source_titles": [
+   "Andorra"
+  ],
+  "gold_groups": [
+   [
+    "Andorra#s4"
+   ]
+  ]
+ },
+ "q35": {
+  "type": "fact",
+  "question": "I don't want to drive on the Isle of Skye. Can I get around the Trotternish peninsula by bus, and how often do they run?",
+  "answer": "Yes. Stagecoach Bus 57 circles Portree, Uig and the Trotternish peninsula (57C clockwise, 57A anti-clockwise), about every 3 hours, Monday to Friday plus Saturdays in summer. Other buses are of limited use.",
+  "source_titles": [
+   "Skye"
+  ],
+  "gold_groups": [
+   [
+    "Skye#s6"
+   ]
+  ]
+ },
+ "q36": {
+  "type": "multi",
+  "question": "How is crossing the border into Monaco different from crossing into Andorra?",
+  "answer": "Neither issues its own visas, and you reach both through Schengen countries. But Monaco has open borders with France (in practice, part of Schengen, no checks), while Andorra is outside the EU and Schengen, so everyone entering goes through customs controls.",
+  "source_titles": [
+   "Monaco",
+   "Andorra"
+  ],
+  "gold_groups": [
+   [
+    "Monaco#s3"
+   ],
+   [
+    "Andorra#s4"
+   ]
+  ]
+ },
+ "q37": {
+  "type": "fact",
+  "question": "I'm planning to camp on Skye. Anything I should know about bugs?",
+  "answer": "Yes, the midges (tiny biting insects) swarm new tents in \"hungry clouds.\" The guide suggests staying in camping pods, where you can shut them out.",
+  "source_titles": [
+   "Skye"
+  ],
+  "gold_groups": [
+   [
+    "Skye#s12"
+   ]
+  ]
+ },
+ "q38": {
+  "type": "none",
+  "question": "What's the speed limit on the single-track roads on Skye?",
+  "answer": "Not in the guide (the Skye article covers passing places but no speed limit; the UK article's \"70 mph\" is only a unit-conversion example, which is a trap)",
+  "source_titles": [
+   "Skye",
+   "United Kingdom"
+  ],
+  "gold_groups": []
+ },
+ "q39": {
+  "type": "exact",
+  "question": "How much cannabis can a tourist buy in one go at an Amsterdam coffeeshop?",
+  "answer": "A maximum of 5 grams per transaction (it's mostly sold in one-gram amounts)",
+  "source_titles": [
+   "Amsterdam"
+  ],
+  "gold_groups": [
+   [
+    "Amsterdam#s43"
+   ]
+  ]
+ },
+ "q40": {
+  "type": "fact",
+  "question": "Is a coffeeshop in Amsterdam a good place to get a cup of coffee?",
+  "answer": "Mainly no. Amsterdam coffeeshops (written as one word) are places licensed to sell cannabis, not to be confused with coffeehouses or cafés. They do all sell coffee too, but for a regular café experience go to a café.",
+  "source_titles": [
+   "Amsterdam"
+  ],
+  "gold_groups": [
+   [
+    "Amsterdam#s43"
+   ]
+  ]
+ }
+}

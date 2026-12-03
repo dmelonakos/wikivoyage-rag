@@ -13,7 +13,6 @@ VECTORS_PATH = f"data/processed/embeddings_{CHUNK_SET}.npy"
 IDS_PATH = f"data/processed/embeddings_{CHUNK_SET}_ids.json"
 
 MODEL = "gemini-embedding-001"
-DIMS = 768
 
 load_dotenv()
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -21,6 +20,7 @@ client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 with open(CHUNKS_PATH, encoding="utf-8") as f:
     chunks = [json.loads(line) for line in f]
 vectors = np.load(VECTORS_PATH)
+DIMS = vectors.shape[1]  # vector length, read from the file (768 for full size, 256 when shrunk)
 with open(IDS_PATH, encoding="utf-8") as f:
     ids = json.load(f)
 
